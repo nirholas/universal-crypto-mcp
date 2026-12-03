@@ -170,7 +170,7 @@ importers:
         version: 2.4.9
       '@vitest/coverage-v8':
         specifier: ^4.1.10
-        version: 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       eslint:
         specifier: ^9.39.5
         version: 9.39.5(jiti@2.7.0)(supports-color@10.2.2)
@@ -206,7 +206,7 @@ importers:
         version: 8.72.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   deploy/enterprise-gateway:
     dependencies:
@@ -274,7 +274,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/agenti:
     dependencies:
@@ -310,7 +310,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/agents/defi-agents:
     dependencies:
@@ -338,7 +338,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/agents/ucai:
     dependencies:
@@ -366,7 +366,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/api-gateway:
     dependencies:
@@ -445,7 +445,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/automation/sweep:
     dependencies:
@@ -496,7 +496,7 @@ importers:
         version: 2.19.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       vite:
         specifier: ^6.4.5
-        version: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+        version: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -506,10 +506,10 @@ importers:
         version: 22.20.5
       '@vitest/coverage-v8':
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       '@vitest/ui':
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       drizzle-kit:
         specifier: ^1.0.0-beta.9-e89174b
         version: 1.0.0-rc.5-ab785fc
@@ -524,7 +524,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/automation/volume:
     devDependencies:
@@ -551,7 +551,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/core:
     dependencies:
@@ -576,7 +576,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/credits:
     dependencies:
@@ -610,7 +610,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/crypto-service:
     dependencies:
@@ -659,7 +659,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/dashboard:
     dependencies:
@@ -696,7 +696,7 @@ importers:
         version: 18.3.7(@types/react@18.3.31)
       '@vitejs/plugin-react':
         specifier: ^4.2.0
-        version: 4.7.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.7.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       autoprefixer:
         specifier: ^10.4.0
         version: 10.6.2(postcss@8.5.32)
@@ -711,10 +711,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^6.4.5
-        version: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+        version: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi: {}
 
@@ -947,7 +947,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/layer2/base-chain-mcp:
     dependencies:
@@ -972,7 +972,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/layer2/optimism-mcp:
     dependencies:
@@ -997,7 +997,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/layer2/polygon-zkevm-mcp:
     dependencies:
@@ -1022,7 +1022,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols:
     dependencies:
@@ -1084,7 +1084,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/compound-v3-mcp:
     dependencies:
@@ -1109,7 +1109,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/curve-mcp:
     dependencies:
@@ -1134,7 +1134,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/gmx-v2-mcp:
     dependencies:
@@ -1159,7 +1159,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/lido-mcp:
     dependencies:
@@ -1184,7 +1184,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/site-legacy:
     dependencies:
@@ -1282,7 +1282,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/protocols/x402: {}
 
@@ -1309,7 +1309,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/rates:
     dependencies:
@@ -1338,7 +1338,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/smart-chain:
     dependencies:
@@ -1366,7 +1366,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/defi/stablecoin-protocol:
     dependencies:
@@ -1394,7 +1394,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/generators: {}
 
@@ -1424,7 +1424,7 @@ importers:
         version: 22.20.5
       '@vitest/coverage-v8':
         specifier: ^2.1.8
-        version: 2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       tsup:
         specifier: ^8.3.5
         version: 8.5.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(jiti@2.7.0)(postcss@8.5.32)(supports-color@8.1.1)(tsx@4.23.15)(typescript@5.9.3)(yaml@2.9.1)
@@ -1436,7 +1436,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/generators/doc-extractor:
     dependencies:
@@ -1509,7 +1509,7 @@ importers:
         version: 18.3.7(@types/react@18.3.31)
       '@vitejs/plugin-react':
         specifier: ^5.1.2
-        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       autoprefixer:
         specifier: ^10.4.19
         version: 10.6.2(postcss@8.5.32)
@@ -1533,7 +1533,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/generators/registry:
     dependencies:
@@ -1600,7 +1600,7 @@ importers:
         version: 8.72.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@vitest/coverage-v8':
         specifier: ^4.0.16
-        version: 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       eslint:
         specifier: ^9.39.2
         version: 9.39.5(jiti@2.7.0)(supports-color@10.2.2)
@@ -1621,7 +1621,7 @@ importers:
         version: 3.8.1
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/generators/web3-playground:
     dependencies:
@@ -1706,10 +1706,10 @@ importers:
         version: 5.10.2(encoding@0.1.14)(rollup@4.68.2)(supports-color@10.2.2)
       '@vitejs/plugin-react':
         specifier: ^5.1.2
-        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/ui':
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       autoprefixer:
         specifier: ^10.4.23
         version: 10.6.2(postcss@8.5.32)
@@ -1742,10 +1742,10 @@ importers:
         version: 8.72.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       vite:
         specifier: ^6.4.5
-        version: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+        version: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/job-worker:
     dependencies:
@@ -1859,7 +1859,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/market-data/coinstats:
     dependencies:
@@ -1997,10 +1997,10 @@ importers:
         version: 8.72.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       '@vitejs/plugin-react':
         specifier: ^5.1.2
-        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/ui':
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       eslint:
         specifier: ^9.18.0
         version: 9.39.5(jiti@2.7.0)(supports-color@10.2.2)
@@ -2033,7 +2033,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/market-data/defi-metrics:
     dependencies:
@@ -2055,7 +2055,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/market-data/dex-aggregator:
     dependencies:
@@ -2220,10 +2220,10 @@ importers:
         version: 8.72.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       '@vitejs/plugin-react':
         specifier: ^5.1.2
-        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/ui':
         specifier: ^4.0.17
-        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       eslint-plugin-jsx-a11y:
         specifier: ^6.10.2
         version: 6.10.2(eslint@9.39.5(jiti@2.7.0)(supports-color@10.2.2))
@@ -2262,7 +2262,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/market-data/price-feeds:
     dependencies:
@@ -2297,7 +2297,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/market-data/prices:
     dependencies:
@@ -2382,7 +2382,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/nft: {}
 
@@ -2409,7 +2409,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/nft/marketplace:
     dependencies:
@@ -2434,7 +2434,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/nft/marketplace-aggregator:
     dependencies:
@@ -2459,7 +2459,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/payments: {}
 
@@ -2490,7 +2490,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/payments/x402:
     dependencies:
@@ -2549,7 +2549,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/payments/x402-stablecoin:
     dependencies:
@@ -2574,7 +2574,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/payments/x402/facilitator:
     dependencies:
@@ -2626,7 +2626,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/price-service:
     dependencies:
@@ -2657,7 +2657,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/query-service:
     dependencies:
@@ -2789,7 +2789,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/shared/mcp-utils:
     dependencies:
@@ -2811,7 +2811,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/shared/utils:
     dependencies:
@@ -2833,7 +2833,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/trading: {}
 
@@ -2934,7 +2934,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/trading/bsc-meme-trading-bot:
     dependencies:
@@ -2977,7 +2977,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/trading/futures-exchange:
     dependencies:
@@ -3220,7 +3220,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets: {}
 
@@ -3260,7 +3260,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets/evm:
     dependencies:
@@ -3291,7 +3291,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets/multisig:
     dependencies:
@@ -3316,7 +3316,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets/shared:
     dependencies:
@@ -3335,7 +3335,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets/solana:
     dependencies:
@@ -3372,7 +3372,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
   packages/wallets/wallet-protocol:
     dependencies:
@@ -3394,7 +3394,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
 
 packages:
 
@@ -20590,8 +20590,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -34190,7 +34190,7 @@ snapshots:
       json-schema-to-ts: 1.6.4
       ts-morph: 12.0.0
 
-  '@vitejs/plugin-react@4.7.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitejs/plugin-react@4.7.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.13(supports-color@10.2.2)
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.13(supports-color@10.2.2))
@@ -34198,11 +34198,11 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-react@5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitejs/plugin-react@5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.13(supports-color@10.2.2)
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.13(supports-color@10.2.2))
@@ -34210,11 +34210,11 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-rc.3
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
-      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-react@5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitejs/plugin-react@5.2.0(supports-color@10.2.2)(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.13(supports-color@10.2.2)
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.13(supports-color@10.2.2))
@@ -34222,11 +34222,11 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-rc.3
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/coverage-v8@2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@bcoe/v8-coverage': 0.2.3
@@ -34240,7 +34240,7 @@ snapshots:
       std-env: 3.10.0
       test-exclude: 7.0.2
       tinyrainbow: 1.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34250,7 +34250,7 @@ snapshots:
       - supports-color
       - vite
 
-  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34262,7 +34262,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34272,7 +34272,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34284,7 +34284,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34294,7 +34294,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34306,7 +34306,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34316,7 +34316,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34328,7 +34328,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34338,7 +34338,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34350,7 +34350,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34359,7 +34359,7 @@ snapshots:
       - msw
       - vite
 
-  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34371,29 +34371,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@vitest/ui'
-      - happy-dom
-      - jsdom
-      - msw
-      - vite
-    optional: true
-
-  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
-    dependencies:
-      '@bcoe/v8-coverage': 1.0.2
-      '@vitest/utils': 4.1.12
-      ast-v8-to-istanbul: 1.0.8
-      istanbul-lib-coverage: 3.2.2
-      istanbul-lib-report: 3.0.1
-      istanbul-reports: 3.2.0
-      magicast: 0.5.5
-      obug: 2.2.1
-      std-env: 4.3.0
-      tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34403,7 +34381,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34415,7 +34393,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34425,7 +34403,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34437,28 +34415,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@vitest/ui'
-      - happy-dom
-      - jsdom
-      - msw
-      - vite
-
-  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
-    dependencies:
-      '@bcoe/v8-coverage': 1.0.2
-      '@vitest/utils': 4.1.12
-      ast-v8-to-istanbul: 1.0.8
-      istanbul-lib-coverage: 3.2.2
-      istanbul-lib-report: 3.0.1
-      istanbul-reports: 3.2.0
-      magicast: 0.5.5
-      obug: 2.2.1
-      std-env: 4.3.0
-      tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34468,7 +34425,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34480,7 +34437,28 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
+    transitivePeerDependencies:
+      - '@types/node'
+      - '@vitest/ui'
+      - happy-dom
+      - jsdom
+      - msw
+      - vite
+
+  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+    dependencies:
+      '@bcoe/v8-coverage': 1.0.2
+      '@vitest/utils': 4.1.12
+      ast-v8-to-istanbul: 1.0.8
+      istanbul-lib-coverage: 3.2.2
+      istanbul-lib-report: 3.0.1
+      istanbul-reports: 3.2.0
+      magicast: 0.5.5
+      obug: 2.2.1
+      std-env: 4.3.0
+      tinyrainbow: 3.2.0
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34490,7 +34468,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.12
@@ -34502,7 +34480,29 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
+    transitivePeerDependencies:
+      - '@types/node'
+      - '@vitest/ui'
+      - happy-dom
+      - jsdom
+      - msw
+      - vite
+    optional: true
+
+  '@vitest/coverage-v8@4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+    dependencies:
+      '@bcoe/v8-coverage': 1.0.2
+      '@vitest/utils': 4.1.12
+      ast-v8-to-istanbul: 1.0.8
+      istanbul-lib-coverage: 3.2.2
+      istanbul-lib-report: 3.0.1
+      istanbul-reports: 3.2.0
+      magicast: 0.5.5
+      obug: 2.2.1
+      std-env: 4.3.0
+      tinyrainbow: 3.2.0
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/ui'
@@ -34527,50 +34527,50 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@20.19.43)(typescript@5.9.3)
-      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@22.20.5)(typescript@5.9.3)
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@25.9.9)(typescript@5.9.3)
-      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@25.9.9)(typescript@5.9.3)
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.15.0(@types/node@25.9.9)(typescript@6.0.3)
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
 
   '@vitest/pretty-format@2.0.5':
     dependencies:
@@ -34602,7 +34602,7 @@ snapshots:
 
   '@vitest/spy@4.1.12': {}
 
-  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34611,7 +34611,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34621,7 +34621,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34630,7 +34630,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34640,7 +34640,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34649,7 +34649,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34659,7 +34659,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34668,7 +34668,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34678,7 +34678,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34687,7 +34687,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34697,7 +34697,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34706,7 +34706,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34715,7 +34715,7 @@ snapshots:
       - msw
       - vite
 
-  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34724,26 +34724,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@vitest/coverage-v8'
-      - happy-dom
-      - jsdom
-      - msw
-      - vite
-    optional: true
-
-  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
-    dependencies:
-      '@vitest/utils': 4.1.12
-      fflate: 0.8.3
-      flatted: 3.4.4
-      pathe: 2.0.3
-      sirv: 3.0.2
-      tinyglobby: 0.2.17
-      tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34753,7 +34734,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34762,7 +34743,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34772,7 +34753,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34781,7 +34762,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34791,7 +34772,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34800,7 +34781,26 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
+    transitivePeerDependencies:
+      - '@types/node'
+      - '@vitest/coverage-v8'
+      - happy-dom
+      - jsdom
+      - msw
+      - vite
+    optional: true
+
+  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+    dependencies:
+      '@vitest/utils': 4.1.12
+      fflate: 0.8.3
+      flatted: 3.4.4
+      pathe: 2.0.3
+      sirv: 3.0.2
+      tinyglobby: 0.2.17
+      tinyrainbow: 3.2.0
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34809,7 +34809,7 @@ snapshots:
       - msw
       - vite
 
-  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34818,7 +34818,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -34827,7 +34827,7 @@ snapshots:
       - msw
       - vite
 
-  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/ui@4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/utils': 4.1.12
       fflate: 0.8.3
@@ -34836,7 +34836,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      vitest: 4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitest/coverage-v8'
@@ -42869,7 +42869,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.51.2
+      terser: 5.51.4
 
   html-tags@5.1.0: {}
 
@@ -45584,7 +45584,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3))
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
@@ -45600,7 +45600,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3))
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
@@ -50643,7 +50643,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3))
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.112.2(@swc/core@1.16.22(@swc/helpers@0.5.24))(clean-css@5.3.3)(esbuild@0.25.12)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.5(@types/node@25.9.9))(uglify-js@3.19.3)
     optionalDependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
@@ -50654,7 +50654,7 @@ snapshots:
       postcss: 8.5.32
       uglify-js: 3.19.3
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -52002,7 +52002,7 @@ snapshots:
       - utf-8-validate
       - zod
 
-  vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1):
+  vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -52015,11 +52015,11 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      terser: 5.51.2
+      terser: 5.51.4
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1):
+  vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -52032,11 +52032,11 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      terser: 5.51.2
+      terser: 5.51.4
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1):
+  vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -52049,11 +52049,11 @@ snapshots:
       fsevents: 2.3.3
       jiti: 1.21.7
       lightningcss: 1.33.0
-      terser: 5.51.2
+      terser: 5.51.4
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1):
+  vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -52066,14 +52066,14 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      terser: 5.51.2
+      terser: 5.51.4
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52090,23 +52090,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 20.19.43
-      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52123,23 +52123,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 20.19.43
-      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52156,23 +52156,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 20.19.43
-      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@20.19.43)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@20.19.43)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@20.19.43)(typescript@5.9.3))(vite@6.4.6(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52189,23 +52189,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 22.20.5
-      '@vitest/coverage-v8': 2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 2.1.9(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(supports-color@8.1.1)(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@2.1.9)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52222,23 +52222,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 22.20.5
-      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52255,23 +52255,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 22.20.5
-      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52288,23 +52288,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 22.20.5
-      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52321,23 +52321,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 22.20.5
-      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@22.20.5)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@22.20.5)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@22.20.5)(typescript@5.9.3))(vite@6.4.6(@types/node@22.20.5)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52354,23 +52354,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 25.9.9
-      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52387,23 +52387,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 25.9.9
-      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.1.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.1.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52420,23 +52420,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 25.9.9
-      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@5.0.10)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52453,23 +52453,23 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 25.9.9
-      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@5.9.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@4.1.12(@edge-runtime/vm@3.2.0)(@opentelemetry/api@1.10.0)(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -52486,14 +52486,14 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@opentelemetry/api': 1.10.0
       '@types/node': 25.9.9
-      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
-      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/coverage-v8': 4.1.12(@types/node@25.9.9)(@vitest/ui@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/ui': 4.1.12(@types/node@25.9.9)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6))(jsdom@27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6))(msw@2.15.0(@types/node@25.9.9)(typescript@6.0.3))(vite@6.4.6(@types/node@25.9.9)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.12)
       happy-dom: 21.0.4(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       jsdom: 27.4.0(@noble/hashes@2.4.0)(bufferutil@4.2.0)(supports-color@10.2.2)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
