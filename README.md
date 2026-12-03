@@ -909,6 +909,7 @@ Working code examples you can run and modify:
 - **[Paid API Example](examples/paid-api/)** - Add x402 payments to Express API
 - **[Trading Bot](examples/trading-bot/)** - Automated trading bot with RSI + MA strategy
 - **[Full Deployment](examples/full-deployment/)** - Production-ready server with all features
+- [Radar Cripto Omega x402 Suite](https://tryponcho.com/m/x402.omegascriptsvip.com) ([GitHub](https://github.com/ommega666-lgtm/omega-x402-suite) | [x402scan](https://www.x402scan.com/recipient/0x1f4EE77D40AF1bb7b2B88AEBB34dE41048623E59/resources)) — 8 live x402 v2 pay-per-call endpoints on Base Mainnet (USDC): anti-rug token scanner, domain phishing audit, Base wallet check, headless Chromium Markdown scraper, code security scanner, OCR, and GPU Whisper transcription (`$0.02`–`$0.25` USDC).
 
 Each example includes:
 - Complete source code
