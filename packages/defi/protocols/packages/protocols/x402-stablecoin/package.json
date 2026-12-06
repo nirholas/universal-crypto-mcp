@@ -79,7 +79,9 @@
   "pnpm": {
     "overrides": {
       "ws@^8": "^8.23.0",
-      "esbuild@0.27": "^0.28.1"
+      "esbuild@0.27": "^0.28.1",
+      "rimraf@3>glob": "^14.0.6",
+      "solhint@4>glob": "^14.0.6"
     }
   }
 }
