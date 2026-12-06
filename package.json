@@ -263,7 +263,12 @@
       "webpack-dev-middleware@6": "^7.4.5",
       "ws@8": "^8.23.0",
       "yaml@2": "^2.8.3",
-      "zod@3": "^4.6.6"
+      "zod@3": "^4.6.6",
+      "rimraf@3>glob": "^14.0.6",
+      "@jest/reporters>glob": "^14.0.6",
+      "jest-config>glob": "^14.0.6",
+      "jest-runtime>glob": "^14.0.6",
+      "test-exclude@6": "^8.0.0"
     }
   }
 }
