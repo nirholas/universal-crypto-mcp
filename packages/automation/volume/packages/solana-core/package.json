@@ -88,6 +88,9 @@
   ],
   "pnpm": {
     "overrides": {
+      "ws@7.5.13": "^7.5.14",
+      "ws@8.22.2": "^8.23.0",
+      "cross-spawn@7.0.6": "^7.1.0",
       "bigint-buffer": "npm:@exodus/bigint-buffer@1.1.5-exodus.1",
       "esbuild@0.27": "^0.28.1",
       "jayson@4": "^5.0.0",
