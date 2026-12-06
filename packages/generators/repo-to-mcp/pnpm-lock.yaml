@@ -7,7 +7,6 @@ settings:
 overrides:
   minimatch@^11: ^11.0.10
   glob@^14: ^14.0.6
-  glob@^7: ^14.0.6
   esbuild@0.27: ^0.28.1
   glob@10: ^14.0.6
   minimatch@10: ^11.0.10

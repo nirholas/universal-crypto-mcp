@@ -210,7 +210,6 @@
     "overrides": {
       "tar@^7": "^8.0.2",
       "glob@^14": "^14.0.6",
-      "glob@^7": "^14.0.6",
       "ws@^8": "^8.23.0",
       "@apidevtools/json-schema-ref-parser@11": "^11.1.1",
       "@babel/core@7": "^7.29.6",

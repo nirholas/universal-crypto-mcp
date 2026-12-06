@@ -72,8 +72,6 @@
     "overrides": {
       "minimatch@^11": "^11.0.10",
       "glob@^14": "^14.0.6",
-      "glob@^7": "^14.0.6",
-      "glob@^8": "^14.0.6",
       "tar@^7": "^8.0.2",
       "@apidevtools/json-schema-ref-parser@11": "^11.1.1",
       "@babel/runtime@7": "^7.26.10",

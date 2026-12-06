@@ -40,7 +40,6 @@
   "pnpm": {
     "overrides": {
       "minimatch@^11": "^11.0.10",
-      "glob@^7": "^14.0.6",
       "ws@^8": "^8.23.0",
       "bigint-buffer": "npm:@exodus/bigint-buffer@1.1.5-exodus.1",
       "decode-uri-component@0.2": "^0.5.1",
