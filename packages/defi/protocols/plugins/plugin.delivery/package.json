@@ -70,6 +70,11 @@
   ],
   "pnpm": {
     "overrides": {
+      "tar@7.5.22": "^8.0.2",
+      "terser@5.51.2": "^5.51.3",
+      "minimatch@11.0.6": "^11.0.8",
+      "cross-spawn@7.0.6": "^7.1.0",
+      "glob@14.0.4": "^14.0.6",
       "@apidevtools/json-schema-ref-parser@11": "^11.1.1",
       "@babel/runtime@7": "^7.26.10",
       "@fastify/busboy@2": "^3.2.2",

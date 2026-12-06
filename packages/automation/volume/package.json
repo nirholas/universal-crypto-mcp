@@ -53,6 +53,12 @@
   ],
   "pnpm": {
     "overrides": {
+      "mongoose@8.24.8": "^8.24.10",
+      "ws@7.5.13": "^7.5.14",
+      "ws@8.21.0": "^8.23.0",
+      "ws@8.22.2": "^8.23.0",
+      "minimatch@11.0.6": "^11.0.8",
+      "cross-spawn@7.0.6": "^7.1.0",
       "@hono/node-server@1": "^2.1.3",
       "bigint-buffer": "npm:@exodus/bigint-buffer@1.1.5-exodus.1",
       "esbuild@0.18": "^0.25.0",
