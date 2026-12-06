@@ -35,6 +35,7 @@
   },
   "pnpm": {
     "overrides": {
+      "tar@^7": "^8.0.2",
       "minimatch@^11": "^11.0.10",
       "ws@^8": "^8.23.0",
       "bigint-buffer": "npm:@exodus/bigint-buffer@1.1.5-exodus.1",

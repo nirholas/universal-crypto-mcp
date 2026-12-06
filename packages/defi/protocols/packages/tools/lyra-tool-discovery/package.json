@@ -133,6 +133,9 @@
   ],
   "pnpm": {
     "overrides": {
+      "minimatch@^10": "^11.0.8",
+      "minimatch@^9": "^11.0.8",
+      "glob@^10": "^14.0.6",
       "minimatch@^11": "^11.0.10",
       "glob@^14": "^14.0.6",
       "cross-spawn@^7": "^7.1.1",
