@@ -102,28 +102,28 @@ contract FeaturedListings is Ownable, ReentrancyGuard {
      * @notice Purchase a featured spot for a service
      * @param serviceId Unique identifier for the service
      * @param tier Featured tier (1=Bronze, 2=Silver, 3=Gold)
-     * @param weeks Number of weeks to feature
+     * @param durationWeeks Number of weeks to feature
      */
     function purchaseFeaturedSpot(
         bytes32 serviceId,
         uint8 tier,
-        uint8 weeks
+        uint8 durationWeeks
     ) external nonReentrant {
         require(tier >= 1 && tier <= 3, "Invalid tier");
-        require(weeks >= 1 && weeks <= 52, "Invalid duration");
+        require(durationWeeks >= 1 && durationWeeks <= 52, "Invalid duration");
         require(
             featuredUntil[serviceId] < block.timestamp,
             "Already featured, use renew or upgrade"
         );
 
-        uint256 price = featuredPrices[tier - 1] * weeks;
+        uint256 price = featuredPrices[tier - 1] * durationWeeks;
         require(price > 0, "Price not set");
 
         // Transfer payment
         paymentToken.safeTransferFrom(msg.sender, feeCollector, price);
 
         // Set featured status
-        featuredUntil[serviceId] = block.timestamp + (weeks * 1 weeks);
+        featuredUntil[serviceId] = block.timestamp + (durationWeeks * 1 weeks);
         featuredTier[serviceId] = FeaturedTier(tier);
         serviceOwners[serviceId] = msg.sender;
         totalSpentOnFeaturing[serviceId] += price;
@@ -147,13 +147,13 @@ contract FeaturedListings is Ownable, ReentrancyGuard {
     /**
      * @notice Renew an existing featured spot
      * @param serviceId Service to renew
-     * @param weeks Number of weeks to extend
+     * @param durationWeeks Number of weeks to extend
      */
     function renewFeaturedSpot(
         bytes32 serviceId,
-        uint8 weeks
+        uint8 durationWeeks
     ) external nonReentrant {
-        require(weeks >= 1 && weeks <= 52, "Invalid duration");
+        require(durationWeeks >= 1 && durationWeeks <= 52, "Invalid duration");
         require(
             featuredTier[serviceId] != FeaturedTier.None,
             "Service not featured"
@@ -164,7 +164,7 @@ contract FeaturedListings is Ownable, ReentrancyGuard {
         );
 
         uint8 currentTier = uint8(featuredTier[serviceId]);
-        uint256 price = featuredPrices[currentTier - 1] * weeks;
+        uint256 price = featuredPrices[currentTier - 1] * durationWeeks;
 
         // Transfer payment
         paymentToken.safeTransferFrom(msg.sender, feeCollector, price);
@@ -174,7 +174,7 @@ contract FeaturedListings is Ownable, ReentrancyGuard {
             ? featuredUntil[serviceId]
             : block.timestamp;
         
-        featuredUntil[serviceId] = startTime + (weeks * 1 weeks);
+        featuredUntil[serviceId] = startTime + (durationWeeks * 1 weeks);
         totalSpentOnFeaturing[serviceId] += price;
         totalFeaturedRevenue += price;
 
@@ -354,16 +354,16 @@ contract FeaturedListings is Ownable, ReentrancyGuard {
     /**
      * @notice Calculate cost for featuring a service
      * @param tier Tier level (1-3)
-     * @param weeks Number of weeks
+     * @param durationWeeks Number of weeks
      * @return Total cost in payment token units
      */
     function calculateCost(
         uint8 tier,
-        uint8 weeks
+        uint8 durationWeeks
     ) external view returns (uint256) {
         require(tier >= 1 && tier <= 3, "Invalid tier");
-        require(weeks >= 1 && weeks <= 52, "Invalid duration");
-        return featuredPrices[tier - 1] * weeks;
+        require(durationWeeks >= 1 && durationWeeks <= 52, "Invalid duration");
+        return featuredPrices[tier - 1] * durationWeeks;
     }
 
     // ============ Admin Functions ============
