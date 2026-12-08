@@ -370,18 +370,23 @@ export function registerX402Tools(server: McpServer): void {
     async () => {
       try {
         const client = getClient()
-        const yieldInfo = await client.getYield()
+        const address = client.getAddress()
+        if (!address) {
+          throw new Error("No EVM wallet address available. Set X402_PRIVATE_KEY to read yield.")
+        }
+        const yieldInfo = await client.getYield(address)
         
         return {
           content: [{
             type: "text",
             text: JSON.stringify({
+              address,
               balance: yieldInfo.balance,
-              pendingYield: yieldInfo.pending,
-              apy: yieldInfo.apy,
-              totalEarned: yieldInfo.totalEarned,
-              lastUpdate: yieldInfo.lastUpdate,
-              projectedMonthly: yieldInfo.projectedMonthly,
+              formattedBalance: yieldInfo.formattedBalance,
+              totalYield: yieldInfo.totalYield,
+              apy: yieldInfo.currentAPY,
+              rebasingEnabled: yieldInfo.rebasingEnabled,
+              lastRebaseAt: yieldInfo.lastRebaseAt,
               note: "USDs automatically rebases - your balance grows without claiming!",
             }, null, 2),
           }],
@@ -715,7 +720,7 @@ export function registerX402Tools(server: McpServer): void {
     "Get current x402 payment configuration and status.",
     {},
     async () => {
-      const validation = validateX402Config(config)
+      const validation = validateX402Config(fullConfig)
       
       return {
         content: [{

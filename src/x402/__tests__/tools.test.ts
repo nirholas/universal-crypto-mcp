@@ -28,7 +28,9 @@ import {
 
 // Mock the x402 client module
 vi.mock('../sdk/client.js', () => ({
-  X402Client: vi.fn().mockImplementation(() => createMockX402Client()),
+  X402Client: vi.fn().mockImplementation(function () {
+    return createMockX402Client();
+  }),
 }));
 
 // Mock the SDK http handler
@@ -181,16 +183,17 @@ describe('x402 MCP Tools', () => {
       expect(result.isError).toBeUndefined();
     });
 
-    it('should return error for invalid URL', async () => {
-      const handler = await getToolHandler('x402_pay_request');
+    it('should reject an invalid URL at the tool schema', async () => {
+      await getToolHandler('x402_pay_request');
+      const { schema } = mockServer.registeredTools.get('x402_pay_request')!;
 
-      const result = await handler({
+      const result = z.object(schema as z.ZodRawShape).safeParse({
         url: 'not-a-valid-url',
         method: 'GET',
         maxPayment: '1.00',
       });
 
-      expect(result.isError).toBe(true);
+      expect(result.success).toBe(false);
     });
 
     it('should respect maxPayment limit', async () => {
@@ -237,7 +240,7 @@ describe('x402 MCP Tools', () => {
     it('should return error when wallet not configured', async () => {
       // Mock unconfigured state
       const { isX402Configured } = await import('../config.js');
-      vi.mocked(isX402Configured).mockReturnValue(false);
+      vi.mocked(isX402Configured).mockReturnValueOnce(false);
 
       const handler = await getToolHandler('x402_balance');
 
@@ -531,13 +534,15 @@ describe('x402 MCP Tools', () => {
 
     it('should reject when gasless disabled', async () => {
       // Mock gasless disabled
-      const { loadX402Config } = await import('../config.js');
-      vi.mocked(loadX402Config).mockReturnValue({
-        evmPrivateKey: TEST_PRIVATE_KEY,
+      const { loadLegacyX402Config } = await import('../config.js');
+      vi.mocked(loadLegacyX402Config).mockReturnValueOnce({
+        privateKey: TEST_PRIVATE_KEY as `0x${string}`,
         chain: 'arbitrum',
         enableGasless: false,
         maxPaymentPerRequest: '10.00',
         debug: false,
+        mainnetEnabled: false,
+        testnetOnly: true,
       });
 
       const handler = await getToolHandler('x402_gasless_send');
@@ -683,6 +688,18 @@ describe('x402 MCP Tools', () => {
       const data = JSON.parse(result.content[0].text);
       expect(data.configured).toBe(true);
       expect(data.chain).toBe('arbitrum');
+    });
+
+    it('should validate the full x402 configuration, not the legacy shape', async () => {
+      const { validateX402Config } = await import('../config.js');
+      const handler = await getToolHandler('x402_config');
+      vi.mocked(validateX402Config).mockClear();
+
+      await handler({});
+
+      expect(validateX402Config).toHaveBeenCalledWith(
+        expect.objectContaining({ evmPrivateKey: TEST_PRIVATE_KEY, defaultChain: 'arbitrum' }),
+      );
     });
 
     it('should include environment variable status', async () => {
