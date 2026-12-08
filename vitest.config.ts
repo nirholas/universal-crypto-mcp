@@ -17,7 +17,7 @@ export default defineConfig({
     globals: true,
     environment: "node",
     include: ["src/**/*.test.ts", "tests/**/*.test.ts"],
-    exclude: ["node_modules", "dist", "build"],
+    exclude: ["node_modules", "dist", "build", "tests/e2e/**"],
     setupFiles: ["./tests/setup.ts"],
     coverage: {
       provider: "v8",
