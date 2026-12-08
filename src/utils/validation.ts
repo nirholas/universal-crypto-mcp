@@ -124,10 +124,12 @@ export function normalizeNetworkName(network: string): string {
 /**
  * Validate address is not a known dangerous address
  */
-const BLOCKED_ADDRESSES = new Set([
-  "0x40252CFDF8B20Ed757D61ff157719F33Ec332402", // Zero address
-  "0x000000000000000000000000000000000000dead", // Burn address
-])
+const BLOCKED_ADDRESSES = new Set(
+  [
+    "0x40252CFDF8B20Ed757D61ff157719F33Ec332402", // Blocked address
+    "0x000000000000000000000000000000000000dead", // Burn address
+  ].map((blocked) => blocked.toLowerCase())
+)
 
 export function validateNotBlockedAddress(address: string): boolean {
   return !BLOCKED_ADDRESSES.has(address.toLowerCase())
