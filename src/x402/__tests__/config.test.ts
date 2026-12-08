@@ -16,7 +16,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { loadX402Config, isX402Configured, validateX402Config, SUPPORTED_CHAINS } from '../config.js';
+import { loadX402Config, isX402Configured, validateX402Config, SUPPORTED_CHAINS, EVM_CHAINS, type X402Config } from '../config.js';
 import { TEST_PRIVATE_KEY } from './mocks/index.js';
 
 describe('X402 Configuration', () => {
@@ -32,6 +32,9 @@ describe('X402 Configuration', () => {
     delete process.env.X402_FACILITATOR_URL;
     delete process.env.X402_MAX_PAYMENT;
     delete process.env.X402_DEBUG;
+    delete process.env.X402_MAINNET_ENABLED;
+    delete process.env.X402_EVM_PRIVATE_KEY;
+    delete process.env.X402_SVM_PRIVATE_KEY;
   });
 
   afterEach(() => {
@@ -59,7 +62,23 @@ describe('X402 Configuration', () => {
       expect(config.evmPrivateKey).toBe(TEST_PRIVATE_KEY);
     });
 
+    it('should fall back to the testnet default when a mainnet chain is requested without opt-in', () => {
+      process.env.X402_CHAIN = 'polygon';
+      const config = loadX402Config();
+
+      expect(config.defaultChain).toBe('base-sepolia');
+      expect(config.mainnetEnabled).toBe(false);
+    });
+
+    it('should load a testnet chain from environment without mainnet opt-in', () => {
+      process.env.X402_CHAIN = 'arbitrum-sepolia';
+      const config = loadX402Config();
+
+      expect(config.defaultChain).toBe('arbitrum-sepolia');
+    });
+
     it('should load chain from environment', () => {
+      process.env.X402_MAINNET_ENABLED = 'true';
       process.env.X402_CHAIN = 'polygon';
       const config = loadX402Config();
 
@@ -67,6 +86,7 @@ describe('X402 Configuration', () => {
     });
 
     it('should load RPC URL from environment', () => {
+      process.env.X402_MAINNET_ENABLED = 'true';
       process.env.X402_RPC_URL = 'https://custom-rpc.example.com';
       process.env.X402_CHAIN = 'polygon';
       const config = loadX402Config();
@@ -108,7 +128,8 @@ describe('X402 Configuration', () => {
     });
 
     it('should handle all supported chains', () => {
-      const chains = ['arbitrum', 'arbitrum-sepolia', 'base', 'ethereum', 'polygon', 'optimism', 'bsc'];
+      const chains = Object.keys(SUPPORTED_CHAINS);
+      process.env.X402_MAINNET_ENABLED = 'true';
 
       for (const chain of chains) {
         process.env.X402_CHAIN = chain;
@@ -152,146 +173,74 @@ describe('X402 Configuration', () => {
   // ============================================================================
 
   describe('validateX402Config', () => {
-    it('should validate complete configuration', () => {
-      const config = {
-        privateKey: TEST_PRIVATE_KEY,
-        chain: 'arbitrum' as const,
+    function makeConfig(overrides: Partial<X402Config> = {}): X402Config {
+      return {
+        evmPrivateKey: TEST_PRIVATE_KEY as `0x${string}`,
+        defaultChain: 'arbitrum',
+        rpcUrls: {},
         enableGasless: true,
         maxPaymentPerRequest: '1.00',
         debug: false,
+        mainnetEnabled: true,
+        testnetOnly: false,
+        requireApprovalAbove: '0.50',
+        ...overrides,
       };
+    }
 
-      const result = validateX402Config(config);
+    it('should validate complete configuration', () => {
+      const result = validateX402Config(makeConfig());
 
       expect(result.valid).toBe(true);
       expect(result.errors).toHaveLength(0);
     });
 
-    it('should warn when private key is missing', () => {
-      const config = {
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '1.00',
-        debug: false,
-      };
+    it('should report an error when no payment key is configured', () => {
+      const result = validateX402Config(makeConfig({ evmPrivateKey: undefined }));
 
-      const result = validateX402Config(config);
-
-      expect(result.errors.some(e => e.includes('X402_PRIVATE_KEY'))).toBe(true);
+      expect(result.valid).toBe(false);
+      expect(result.errors.some(e => e.includes('No payment keys configured'))).toBe(true);
+      expect(result.warnings.some(w => w.includes('X402_EVM_PRIVATE_KEY not set'))).toBe(true);
     });
 
     it('should error on invalid private key format - missing 0x', () => {
-      const config = {
-        privateKey: 'ac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80' as `0x${string}`,
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '1.00',
-        debug: false,
-      };
+      const result = validateX402Config(makeConfig({
+        evmPrivateKey: 'ac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80' as `0x${string}`,
+      }));
 
-      const result = validateX402Config(config);
-
+      expect(result.valid).toBe(false);
       expect(result.errors.some(e => e.includes('0x'))).toBe(true);
     });
 
     it('should error on invalid private key length', () => {
-      const config = {
-        privateKey: '0x1234' as `0x${string}`,
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '1.00',
-        debug: false,
-      };
+      const result = validateX402Config(makeConfig({ evmPrivateKey: '0x1234' as `0x${string}` }));
 
-      const result = validateX402Config(config);
-
+      expect(result.valid).toBe(false);
       expect(result.errors.some(e => e.includes('32-byte'))).toBe(true);
     });
 
-    it('should error on unsupported chain', () => {
-      const config = {
-        privateKey: TEST_PRIVATE_KEY,
-        chain: 'unsupported' as any,
-        enableGasless: true,
-        maxPaymentPerRequest: '1.00',
-        debug: false,
-      };
+    it('should error on an invalid SVM key length', () => {
+      const result = validateX402Config(makeConfig({ svmPrivateKey: 'short' }));
 
-      const result = validateX402Config(config);
+      expect(result.valid).toBe(false);
+      expect(result.errors.some(e => e.includes('X402_SVM_PRIVATE_KEY'))).toBe(true);
+    });
+
+    it('should error on unsupported chain', () => {
+      const result = validateX402Config(makeConfig({ defaultChain: 'unsupported' as any }));
 
       expect(result.errors.some(e => e.includes('not supported'))).toBe(true);
     });
 
-    it('should error on invalid max payment - negative', () => {
-      const config = {
-        privateKey: TEST_PRIVATE_KEY,
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '-1.00',
-        debug: false,
-      };
-
-      const result = validateX402Config(config);
+    it.each(['-1.00', 'invalid', '0'])('should error on invalid max payment %s', (amount) => {
+      const result = validateX402Config(makeConfig({ maxPaymentPerRequest: amount }));
 
       expect(result.errors.some(e => e.includes('positive'))).toBe(true);
-    });
-
-    it('should error on invalid max payment - not a number', () => {
-      const config = {
-        privateKey: TEST_PRIVATE_KEY,
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: 'invalid',
-        debug: false,
-      };
-
-      const result = validateX402Config(config);
-
-      expect(result.errors.some(e => e.includes('positive'))).toBe(true);
-    });
-
-    it('should error on zero max payment', () => {
-      const config = {
-        privateKey: TEST_PRIVATE_KEY,
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '0',
-        debug: false,
-      };
-
-      const result = validateX402Config(config);
-
-      expect(result.errors.some(e => e.includes('positive'))).toBe(true);
-    });
-
-    it('should be valid even with warnings about missing private key', () => {
-      const config = {
-        chain: 'arbitrum' as const,
-        enableGasless: true,
-        maxPaymentPerRequest: '1.00',
-        debug: false,
-      };
-
-      const result = validateX402Config(config);
-
-      // Should still be considered "valid" for read-only operations
-      expect(result.valid).toBe(true);
-      expect(result.errors.some(e => e.includes('disabled'))).toBe(true);
     });
 
     it('should validate all supported chains', () => {
-      const chains = ['arbitrum', 'arbitrum-sepolia', 'base', 'ethereum', 'polygon', 'optimism', 'bsc'] as const;
-
-      for (const chain of chains) {
-        const config = {
-          privateKey: TEST_PRIVATE_KEY,
-          chain,
-          enableGasless: true,
-          maxPaymentPerRequest: '1.00',
-          debug: false,
-        };
-
-        const result = validateX402Config(config);
+      for (const chain of Object.keys(SUPPORTED_CHAINS) as Array<keyof typeof SUPPORTED_CHAINS>) {
+        const result = validateX402Config(makeConfig({ defaultChain: chain }));
         expect(result.valid).toBe(true);
         expect(result.errors).toHaveLength(0);
       }
@@ -301,15 +250,7 @@ describe('X402 Configuration', () => {
       const amounts = ['0.01', '0.50', '1.00', '10.00', '100.00', '1000.00'];
 
       for (const amount of amounts) {
-        const config = {
-          privateKey: TEST_PRIVATE_KEY,
-          chain: 'arbitrum' as const,
-          enableGasless: true,
-          maxPaymentPerRequest: amount,
-          debug: false,
-        };
-
-        const result = validateX402Config(config);
+        const result = validateX402Config(makeConfig({ maxPaymentPerRequest: amount }));
         expect(result.valid).toBe(true);
       }
     });
@@ -331,7 +272,7 @@ describe('X402 Configuration', () => {
     });
 
     it('should have valid CAIP-2 identifiers', () => {
-      for (const [chain, info] of Object.entries(SUPPORTED_CHAINS)) {
+      for (const [chain, info] of Object.entries(EVM_CHAINS)) {
         expect(info.caip2).toMatch(/^eip155:\d+$/);
       }
     });
@@ -414,6 +355,7 @@ describe('X402 Configuration', () => {
     });
 
     it('should reflect environment changes', () => {
+      process.env.X402_MAINNET_ENABLED = 'true';
       process.env.X402_CHAIN = 'arbitrum';
       const config1 = loadX402Config();
 
