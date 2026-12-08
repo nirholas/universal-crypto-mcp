@@ -48,7 +48,7 @@ export const startHTTPServer = async () => {
     // Session management for stateful connections
     const sessions: Map<string, {
       transport: StreamableHTTPServerTransport
-      server: ReturnType<typeof startServer>
+      server: Awaited<ReturnType<typeof startServer>>
     }> = new Map()
 
     // Health check endpoint
@@ -113,7 +113,7 @@ export const startHTTPServer = async () => {
           }
         })
 
-        const server = startServer()
+        const server = await startServer()
 
         // Handle session close
         transport.onclose = () => {

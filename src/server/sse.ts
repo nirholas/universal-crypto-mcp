@@ -25,7 +25,7 @@ import { startServer } from "./base"
 export const startSSEServer = async () => {
   try {
     const app = express()
-    const server = startServer()
+    const server = await startServer()
     
     app.use(cors({
       origin: "*",
