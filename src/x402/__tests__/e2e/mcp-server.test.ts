@@ -48,7 +48,9 @@ vi.mock('viem/accounts', () => ({
 
 // Mock the client module
 vi.mock('../../sdk/client.js', () => ({
-  X402Client: vi.fn().mockImplementation(() => createMockX402Client()),
+  X402Client: vi.fn().mockImplementation(function () {
+    return createMockX402Client();
+  }),
 }));
 
 describe('X402 MCP Server E2E', () => {
@@ -153,7 +155,7 @@ describe('X402 MCP Server E2E', () => {
       expect(result.content[0].type).toBe('text');
       
       const data = JSON.parse(result.content[0].text);
-      expect(data.defaultChain).toBeDefined();
+      expect(data.chain).toBeDefined();
     });
 
     it('should invoke x402_networks tool', async () => {
