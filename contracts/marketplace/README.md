@@ -115,8 +115,9 @@ stake(amount) → [7 days] → requestUnstake(amount) → [7 days] → unstake()
 curl -L https://foundry.paradigm.xyz | bash
 foundryup
 
-# Install OpenZeppelin
-forge install OpenZeppelin/openzeppelin-contracts-upgradeable
+# Install the Solidity dependencies (forge-std and OpenZeppelin) from the repo root.
+# foundry.toml resolves them from node_modules, so no `forge install` is needed.
+pnpm install
 ```
 
 ### Deploy to Testnet
