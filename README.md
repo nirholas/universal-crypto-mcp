@@ -730,17 +730,33 @@ src/
 git clone https://github.com/nirholas/universal-crypto-mcp
 cd universal-crypto-mcp
 
-# Install
-npm install
+# Install (tested with pnpm 12; Node 18+)
+pnpm install
+
+# Build and test
+pnpm run build
+pnpm run test
 
 # Run dev server (stdio - Claude)
-npm run dev
+pnpm run dev
 
 # Run dev server (HTTP - ChatGPT)
-npm run dev:http
+pnpm run dev:http
 
 # Run dev server (SSE - legacy)
-npm run dev:sse
+pnpm run dev:sse
+```
+
+Install scripts for native dependencies are approved in `pnpm-workspace.yaml` (`allowBuilds`). If you need a local browser for a feature that uses `puppeteer`, approve it with `pnpm approve-builds puppeteer`.
+
+### Solidity contracts
+
+The Solidity dependencies (forge-std and OpenZeppelin) are installed by `pnpm install` into `node_modules` and wired up through `foundry.toml`, so there is no `forge install` step. With [Foundry](https://getfoundry.sh) installed:
+
+```bash
+pnpm install
+forge build
+forge test
 ```
 
 ---
@@ -1804,15 +1820,15 @@ git clone https://github.com/YOUR_USERNAME/universal-crypto-mcp.git
 cd universal-crypto-mcp
 
 # Install dependencies
-npm install
+pnpm install
 
 # Create a feature branch
 git checkout -b feat/your-feature
 
 # Make your changes, then run checks
-npm run lint          # Check code style
-npm test              # Run tests
-npm run test:coverage # Check coverage
+pnpm run lint          # Check code style
+pnpm test              # Run tests
+pnpm run test:coverage # Check coverage
 
 # Commit with conventional commits
 git commit -m "feat(module): add new feature"
