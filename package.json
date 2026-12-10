@@ -1,7 +1,7 @@
 {
   "name": "@nirholas/universal-crypto-mcp",
-  "version": "1.1.3",
-  "description": "The most extensive crypto MCP repository - 60+ networks, 100+ tools, DEX/CEX, DeFi, wallets, market data, automation, and x402 payments",
+  "version": "1.1.4",
+  "description": "Model Context Protocol server with 720 tools for EVM blockchains: swaps, bridges, DeFi lending and staking, market data, GoPlus security checks and x402 payments over stdio, HTTP or SSE",
   "type": "module",
   "main": "./dist/lib.js",
   "exports": {
@@ -196,5 +196,9 @@
     "type": "github",
     "url": "https://github.com/sponsors/nirholas"
   },
-  "mcpName": "io.github.nirholas/universal-crypto-mcp"
+  "mcpName": "io.github.nirholas/universal-crypto-mcp",
+  "homepage": "https://github.com/nirholas/universal-crypto-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/nirholas/universal-crypto-mcp/issues"
+  }
 }

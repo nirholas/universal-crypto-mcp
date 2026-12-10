@@ -37,8 +37,8 @@ npx @nirholas/universal-crypto-mcp
 <p align="center">
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Compatible-6366f1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyek0xMiAyMGMtNC40MSAwLTgtMy41OS04LThzMy41OS04IDgtOCA4IDMuNTkgOCA4LTMuNTkgOC04IDh6Ii8+PC9zdmc+" alt="MCP Compatible"></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5.0-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 18+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=for-the-badge" alt="License: Apache 2.0"></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-22.20+%20%7C%2024.5+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 22.20+ or 24.5+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-All%20rights%20reserved-lightgrey.svg?style=for-the-badge" alt="License: All rights reserved"></a>
 </p>
 
 <p align="center">
@@ -49,6 +49,12 @@ npx @nirholas/universal-crypto-mcp
 <p align="center">
   <img src=".github/demo.svg" alt="Universal Crypto MCP Demo" width="800">
 </p>
+
+Universal Crypto MCP is a Model Context Protocol server that gives AI agents such as Claude, ChatGPT and Cursor 720 tools for EVM blockchains: token swaps, bridges, DeFi lending and staking, market data, security checks and x402 payments, over stdio, HTTP or SSE.
+
+```bash
+npx -y @nirholas/universal-crypto-mcp
+```
 
 ## Crypto MCP Hub: 170 crypto MCP servers, one connector
 
@@ -113,7 +119,7 @@ Enable AI agents (Claude, ChatGPT, Cursor) to interact with any EVM blockchain t
 
 | Feature | Universal Crypto MCP | Other MCP Servers |
 |---------|---------------------|-------------------|
-| **Tools** | 380+ tools | 10-50 tools |
+| **Tools** | 720 tools | 10-50 tools |
 | **Chains** | 20+ chains (EVM + multi-chain) | 1-3 chains |
 | **DEX Support** | Multi-aggregator (1inch, 0x, ParaSwap) | Single DEX or none |
 | **Security** | GoPlus, honeypot, rug pull detection | Basic or none |
@@ -295,7 +301,7 @@ export X402_CHAIN=arbitrum      # Default chain (or base, ethereum, polygon)
 | Arbitrum | `eip155:42161` | ✅ Supported |
 | Ethereum | `eip155:1` | ✅ Supported |
 | Polygon | `eip155:137` | ✅ Supported |
-| Solana | `solana:mainnet` | ✅ Supported |
+| Solana | `solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp` | ✅ Supported |
 
 ### Example
 
@@ -1857,9 +1863,34 @@ npm run lint:fix  # Auto-fix issues
 
 ---
 
+## FAQ
+
+### What is Universal Crypto MCP?
+A Model Context Protocol server, published on npm as `@nirholas/universal-crypto-mcp`, that exposes 720 tools for EVM blockchains (swaps, bridges, lending, staking, prices, GoPlus security checks, x402 payments) to AI clients such as Claude Desktop, Claude Code, Cursor and ChatGPT.
+
+### How do I run it?
+`npx -y @nirholas/universal-crypto-mcp` starts it over stdio. Add `--http` for Streamable HTTP (ChatGPT Developer Mode) or `--sse` for legacy SSE clients.
+
+### Do I need a private key?
+Only for write operations such as swaps and transfers (`PRIVATE_KEY`). Read-only tools (prices, DeFi analytics, security checks, DEX analytics) work without one.
+
+### Do I need API keys?
+No. CoinGecko, DefiLlama, GoPlus and GeckoTerminal work on their free tiers. Optional keys (`COINGECKO_API_KEY`, `LUNARCRUSH_API_KEY`, `CRYPTOPANIC_API_KEY`, `RUBIC_API_KEY` and others listed under Environment Variables) raise limits or unlock extra data. Custom RPC URLs are optional; public RPCs are used by default.
+
+### What is the difference from Crypto MCP Hub?
+Universal Crypto MCP is one server with its own tools. [Crypto MCP Hub](packages/crypto-mcp-hub) (`@nirholas/crypto-mcp-hub`) is a separate package that fronts 170 third-party crypto MCP servers behind one endpoint.
+
+### Which Node.js versions are supported?
+Node.js 22.20+ or 24.5+, as declared in `engines`.
+
+### What license is it under?
+All rights reserved. See [LICENSE](LICENSE).
+
+---
+
 ## 📜 License
 
-Apache-2.0 © [nich](https://github.com/nirholas)
+Copyright 2026 nirholas. All rights reserved. See [LICENSE](LICENSE).
 
 ---
 
