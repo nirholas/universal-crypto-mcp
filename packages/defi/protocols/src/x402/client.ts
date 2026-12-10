@@ -117,7 +117,7 @@ export function createSvmSigner(privateKeyBase58: string): ClientSvmSigner {
  * 
  * @example
  * detectChainType("eip155:8453")  // "evm"
- * detectChainType("solana:mainnet")  // "svm"
+ * detectChainType("solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp")  // "svm"
  */
 export function detectChainType(caip2: string): "evm" | "svm" {
   if (caip2.startsWith("eip155:")) {
