@@ -132,6 +132,7 @@ public/sitemap.xml
 public/sitemap-index.xml
 sitemap*.xml
 robots.txt
+!docs/content/robots.txt
 
 # Git hooks
 .husky/prepare-commit-msg
