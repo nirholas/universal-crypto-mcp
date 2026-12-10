@@ -204,7 +204,7 @@ class ForensicAnalyzer:
     def _extract_code_entities(self, filepath: Path, content: str) -> List[CodeEntity]:
         """Extract code entities from a file."""
         entities = []
-        content_hash = hashlib.md5(content.encode()).hexdigest()
+        content_hash = hashlib.md5(content.encode(), usedforsecurity=False).hexdigest()
         
         # Add file-level entity
         entities.append(CodeEntity(
@@ -258,7 +258,7 @@ class ForensicAnalyzer:
                     entity_type="function",
                     line_start=i,
                     line_end=i,  # Simplified
-                    content_hash=hashlib.md5(line.encode()).hexdigest(),
+                    content_hash=hashlib.md5(line.encode(), usedforsecurity=False).hexdigest(),
                 ))
             
             # Classes
@@ -271,7 +271,7 @@ class ForensicAnalyzer:
                     entity_type="class",
                     line_start=i,
                     line_end=i,
-                    content_hash=hashlib.md5(line.encode()).hexdigest(),
+                    content_hash=hashlib.md5(line.encode(), usedforsecurity=False).hexdigest(),
                 ))
             
             # Track imports
@@ -306,7 +306,7 @@ class ForensicAnalyzer:
                         entity_type=entity_type,
                         line_start=i,
                         line_end=i,
-                        content_hash=hashlib.md5(line.encode()).hexdigest(),
+                        content_hash=hashlib.md5(line.encode(), usedforsecurity=False).hexdigest(),
                     ))
         
         return entities
@@ -328,7 +328,7 @@ class ForensicAnalyzer:
                     entity_type="function",
                     line_start=i,
                     line_end=i,
-                    content_hash=hashlib.md5(line.encode()).hexdigest(),
+                    content_hash=hashlib.md5(line.encode(), usedforsecurity=False).hexdigest(),
                 ))
             
             match = type_pattern.match(line)
@@ -339,7 +339,7 @@ class ForensicAnalyzer:
                     entity_type=match.group(2),
                     line_start=i,
                     line_end=i,
-                    content_hash=hashlib.md5(line.encode()).hexdigest(),
+                    content_hash=hashlib.md5(line.encode(), usedforsecurity=False).hexdigest(),
                 ))
         
         return entities
@@ -358,7 +358,7 @@ class ForensicAnalyzer:
     
     def _extract_doc_entity(self, filepath: Path, content: str) -> DocEntity:
         """Extract documentation entity from file."""
-        content_hash = hashlib.md5(content.encode()).hexdigest()
+        content_hash = hashlib.md5(content.encode(), usedforsecurity=False).hexdigest()
         
         # Extract title (first heading)
         title_match = re.search(r"^#\s+(.+)$", content, re.MULTILINE)

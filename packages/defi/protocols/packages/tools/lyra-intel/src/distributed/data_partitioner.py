@@ -57,7 +57,7 @@ class DataPartitioner:
     def _hash_partition(self, data: list[Any], key_func=None) -> None:
         for item in data:
             key = key_func(item) if key_func else str(item)
-            hash_val = int(hashlib.md5(str(key).encode()).hexdigest(), 16)
+            hash_val = int(hashlib.md5(str(key).encode(), usedforsecurity=False).hexdigest(), 16)
             partition_id = hash_val % self.num_partitions
             self.partitions[partition_id].add_item(item)
 
@@ -90,7 +90,7 @@ class DataPartitioner:
     def get_partition(self, key: Any, key_func=None) -> int:
         if self.strategy == PartitionStrategy.HASH:
             key_str = key_func(key) if key_func else str(key)
-            hash_val = int(hashlib.md5(str(key_str).encode()).hexdigest(), 16)
+            hash_val = int(hashlib.md5(str(key_str).encode(), usedforsecurity=False).hexdigest(), 16)
             return hash_val % self.num_partitions
         return 0
 

@@ -116,7 +116,7 @@ class ArchiveIndexer:
                 code_connections=connections,
                 line_numbers=line_numbers,
                 keywords=keywords,
-                content_hash=hashlib.md5(content.encode()).hexdigest(),
+                content_hash=hashlib.md5(content.encode(), usedforsecurity=False).hexdigest(),
                 archived_date=datetime.now(),
                 file_size_bytes=len(content.encode()),
             )
