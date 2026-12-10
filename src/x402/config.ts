@@ -197,7 +197,7 @@ export const EVM_CHAINS: Record<X402Chain, NetworkConfig> = {
  */
 export const SVM_CHAINS: Record<X402SvmChain, NetworkConfig> = {
   "solana-mainnet": {
-    caip2: "solana:mainnet",
+    caip2: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
     name: "Solana Mainnet",
     testnet: false,
     chainType: "svm",
@@ -208,7 +208,7 @@ export const SVM_CHAINS: Record<X402SvmChain, NetworkConfig> = {
     ],
   },
   "solana-devnet": {
-    caip2: "solana:devnet",
+    caip2: "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
     name: "Solana Devnet",
     testnet: true,
     chainType: "svm",
