@@ -165,7 +165,8 @@ export function getChain(
 /**
  * Gets the appropriate RPC URL for the specified chain ID or network name
  * @param chainIdentifier Chain ID (number) or network name (string)
- * @returns The RPC URL for the specified chain
+ * @returns The RPC URL for the specified chain. A custom endpoint from the
+ * environment (for example ARBITRUM_RPC_URL) takes precedence over the built-in one.
  */
 export function getRpcUrl(
   chainIdentifier: number | string = DEFAULT_CHAIN_ID
@@ -175,7 +176,38 @@ export function getRpcUrl(
       ? resolveChainId(chainIdentifier)
       : chainIdentifier
 
-  return rpcUrlMap[chainId] || DEFAULT_RPC_URL
+  return rpcUrlFromEnv(chainId) || rpcUrlMap[chainId] || DEFAULT_RPC_URL
+}
+
+/**
+ * Environment variables that override the built-in public RPC endpoint of a
+ * mainnet, in priority order. The first set, non-blank one wins.
+ */
+const RPC_ENV_NAMES: Record<number, string[]> = {
+  1: ["ETHEREUM_RPC_URL", "ETH_RPC_URL"],
+  10: ["OPTIMISM_RPC_URL"],
+  42161: ["ARBITRUM_RPC_URL", "ARB_RPC_URL"],
+  8453: ["BASE_RPC_URL"],
+  137: ["POLYGON_RPC_URL"],
+  56: ["BSC_RPC_URL"],
+  204: ["OPBNB_RPC_URL"],
+  4689: ["IOTEX_RPC_URL"]
+}
+
+/**
+ * Reads a custom RPC endpoint for a chain from the environment. `RPC_URL`
+ * applies only to the default chain and ranks below the chain-specific names.
+ */
+function rpcUrlFromEnv(chainId: number): string | undefined {
+  const names = [
+    ...(RPC_ENV_NAMES[chainId] ?? []),
+    ...(chainId === DEFAULT_CHAIN_ID ? ["RPC_URL"] : [])
+  ]
+  for (const name of names) {
+    const value = process.env[name]?.trim()
+    if (value) return value
+  }
+  return undefined
 }
 
 /**

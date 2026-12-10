@@ -4,14 +4,15 @@
  * @github github.com/nirholas
  * @license Apache-2.0
  */
-import { describe, it, expect } from "vitest"
+import { afterEach, describe, it, expect, vi } from "vitest"
 
 import {
   chainMap,
   networkNameMap,
   rpcUrlMap,
   DEFAULT_CHAIN_ID,
-  DEFAULT_RPC_URL
+  DEFAULT_RPC_URL,
+  getRpcUrl
 } from "@/evm/chains"
 
 describe("EVM Chains Configuration", () => {
@@ -91,6 +92,40 @@ describe("EVM Chains Configuration", () => {
 
     it("should have valid default RPC URL", () => {
       expect(DEFAULT_RPC_URL).toMatch(/^https:\/\//)
+    })
+  })
+
+  describe("getRpcUrl environment overrides", () => {
+    afterEach(() => {
+      vi.unstubAllEnvs()
+    })
+
+    it("uses <CHAIN>_RPC_URL for a mainnet when it is set", () => {
+      vi.stubEnv("ARBITRUM_RPC_URL", "https://arb.example.test/rpc")
+      vi.stubEnv("BASE_RPC_URL", "https://base.example.test/rpc")
+      expect(getRpcUrl("arbitrum")).toBe("https://arb.example.test/rpc")
+      expect(getRpcUrl(8453)).toBe("https://base.example.test/rpc")
+    })
+
+    it("accepts the ETH and ARB short names listed in server.json", () => {
+      vi.stubEnv("ETH_RPC_URL", "https://eth.example.test/rpc")
+      vi.stubEnv("ARB_RPC_URL", "https://arb-short.example.test/rpc")
+      expect(getRpcUrl("ethereum")).toBe("https://eth.example.test/rpc")
+      expect(getRpcUrl("arbitrum")).toBe("https://arb-short.example.test/rpc")
+    })
+
+    it("prefers the chain-specific variable over RPC_URL, and RPC_URL only sets the default chain", () => {
+      vi.stubEnv("RPC_URL", "https://default.example.test/rpc")
+      vi.stubEnv("POLYGON_RPC_URL", "https://polygon.example.test/rpc")
+      expect(getRpcUrl(DEFAULT_CHAIN_ID)).toBe("https://default.example.test/rpc")
+      expect(getRpcUrl("polygon")).toBe("https://polygon.example.test/rpc")
+      expect(getRpcUrl("optimism")).toBe(rpcUrlMap[10])
+    })
+
+    it("falls back to the built-in public endpoint when nothing is set or the value is blank", () => {
+      vi.stubEnv("OPTIMISM_RPC_URL", "   ")
+      expect(getRpcUrl("optimism")).toBe(rpcUrlMap[10])
+      expect(getRpcUrl("bsc")).toBe(rpcUrlMap[56])
     })
   })
 })

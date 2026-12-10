@@ -46,15 +46,6 @@ LUNARCRUSH_API_KEY=your_key
 
 # CryptoCompare API key
 CRYPTOCOMPARE_API_KEY=your_key
-
-# Alchemy API key (enhanced RPC)
-ALCHEMY_API_KEY=your_key
-
-# Infura Project ID
-INFURA_PROJECT_ID=your_project_id
-
-# GoPlus API key (security analysis)
-GOPLUS_API_KEY=your_key
 ```
 
 ### Network Configuration
@@ -63,7 +54,8 @@ GOPLUS_API_KEY=your_key
 # Default chain for EVM operations
 DEFAULT_CHAIN=ethereum
 
-# Custom RPC URLs (optional)
+# Custom RPC URLs (optional). Also OPTIMISM_RPC_URL, BASE_RPC_URL, OPBNB_RPC_URL, IOTEX_RPC_URL,
+# ETH_RPC_URL and ARB_RPC_URL as short names, and RPC_URL for the default chain
 ETHEREUM_RPC_URL=https://eth-mainnet.g.alchemy.com/v2/...
 POLYGON_RPC_URL=https://polygon-mainnet.g.alchemy.com/v2/...
 BSC_RPC_URL=https://bsc-dataseed.binance.org

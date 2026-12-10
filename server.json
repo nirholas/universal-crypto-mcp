@@ -35,12 +35,6 @@
           "description": "Wallet private key for signing transactions",
           "isRequired": false,
           "isSecret": true
-        },
-        {
-          "name": "ALCHEMY_API_KEY",
-          "description": "Alchemy API key for enhanced RPC access",
-          "isRequired": false,
-          "isSecret": true
         }
       ]
     }
