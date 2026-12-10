@@ -30,7 +30,7 @@ Ask Claude to list available tools:
 
 > "What crypto tools do you have available?"
 
-Claude will show you the 380+ tools organized by category:
+Claude will show you the 720 tools organized by category:
 - Market Data
 - Trading
 - DeFi

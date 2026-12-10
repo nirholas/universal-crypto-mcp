@@ -12,7 +12,7 @@ Welcome to Universal Crypto MCP! This guide will get you up and running in 5 min
 
 ## What is Universal Crypto MCP?
 
-Universal Crypto MCP is a Model Context Protocol (MCP) server that gives AI assistants access to 380+ blockchain tools across 60+ networks. It enables AI agents to:
+Universal Crypto MCP is a Model Context Protocol (MCP) server that gives AI assistants access to 720 blockchain tools across 20+ chains. It enables AI agents to:
 
 - 💰 Check balances and transfer tokens
 - 🔄 Execute DeFi swaps and lending
@@ -198,7 +198,7 @@ MODULES=wallet,defi,market-data npx @nirholas/universal-crypto-mcp
 - [Installation Guide](./installation.md) - Detailed setup instructions
 - [Configuration](./configuration.md) - All configuration options
 - [First Tool Tutorial](./first-tool.md) - Build your first tool
-- [Tool Catalog](../tools/catalog.md) - Browse all 380+ tools
+- [Tool Catalog](../tools/catalog.md) - Browse all 720 tools
 - [x402 Protocol](../x402/overview.md) - HTTP 402 payments
 
 ## Getting Help

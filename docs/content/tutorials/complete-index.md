@@ -67,7 +67,7 @@ This directory contains step-by-step tutorials for building with Universal Crypt
 
 Before starting any tutorial, ensure you have:
 
-- Node.js 18+ installed
+- Node.js 22.20+ or 24.5+ installed
 - Basic TypeScript/JavaScript knowledge  
 - A code editor (VS Code recommended)
 - MCP-compatible client (Claude Desktop, Cursor, etc.)
