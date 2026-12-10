@@ -1,6 +1,6 @@
 {
   "name": "@nirholas/universal-crypto-mcp",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Model Context Protocol server with 720 tools for EVM blockchains: swaps, bridges, DeFi lending and staking, market data, GoPlus security checks and x402 payments over stdio, HTTP or SSE",
   "type": "module",
   "main": "./dist/lib.js",

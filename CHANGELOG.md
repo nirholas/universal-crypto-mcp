@@ -84,6 +84,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Lowered test coverage thresholds to realistic levels
 - Updated mkdocs navigation with new pages
 
+## [1.1.5] - 2026-12-10
+
+### Fixed
+- The EVM tools now read the documented RPC variables. `getRpcUrl` prefers a non-blank chain-specific variable (`ETHEREUM_RPC_URL` or `ETH_RPC_URL`, `ARBITRUM_RPC_URL` or `ARB_RPC_URL`, `BASE_RPC_URL`, `OPTIMISM_RPC_URL`, `POLYGON_RPC_URL`, `BSC_RPC_URL`, `OPBNB_RPC_URL`, `IOTEX_RPC_URL`), then `RPC_URL` for the default chain, then the built-in public endpoint. Before, only the CLI live-data path saw these variables.
+
+### Removed
+- `ALCHEMY_API_KEY`, `INFURA_PROJECT_ID` and `GOPLUS_API_KEY` from `server.json`, because no code reads them.
+
 ## [0.1.0] - 2026-01-22
 
 ### Added

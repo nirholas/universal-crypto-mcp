@@ -7,7 +7,7 @@
     "url": "https://github.com/nirholas/universal-crypto-mcp",
     "source": "github"
   },
-  "version": "1.1.4",
+  "version": "1.1.5",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/nirholas/g1t/d9a0ee206b8136472c04384905999369f198b3c9/milady.svg",
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "@nirholas/universal-crypto-mcp",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
