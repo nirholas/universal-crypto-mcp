@@ -383,7 +383,7 @@ getNetworkConfig(network?:
   usdc: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85";
 }
   | {
-  caip2: "solana:mainnet";
+  caip2: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp";
   chainId: "mainnet-beta";
   gasToken: "SOL";
   name: "Solana Mainnet";
@@ -392,7 +392,7 @@ getNetworkConfig(network?:
   usdc: "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
 }
   | {
-  caip2: "solana:devnet";
+  caip2: "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1";
   chainId: "devnet";
   gasToken: "SOL";
   name: "Solana Devnet";
@@ -498,7 +498,7 @@ Get network configuration
   `usdc`: `"0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"`;
 \}
   \| \{
-  `caip2`: `"solana:mainnet"`;
+  `caip2`: `"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"`;
   `chainId`: `"mainnet-beta"`;
   `gasToken`: `"SOL"`;
   `name`: `"Solana Mainnet"`;
@@ -507,7 +507,7 @@ Get network configuration
   `usdc`: `"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"`;
 \}
   \| \{
-  `caip2`: `"solana:devnet"`;
+  `caip2`: `"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"`;
   `chainId`: `"devnet"`;
   `gasToken`: `"SOL"`;
   `name`: `"Solana Devnet"`;
