@@ -47,7 +47,7 @@
     "ts-node": "^10.9.0"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "keywords": [
     "solana",

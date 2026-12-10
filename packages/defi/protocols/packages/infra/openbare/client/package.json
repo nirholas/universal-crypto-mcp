@@ -46,7 +46,7 @@
     "directory": "packages/defi/protocols/packages/infra/openbare/client"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

@@ -4,7 +4,7 @@
 # ============================================
 # Stage 1: Base with pnpm
 # ============================================
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 RUN apk add --no-cache libc6-compat
 WORKDIR /app
 RUN corepack enable && corepack prepare pnpm@latest --activate
@@ -29,7 +29,7 @@ RUN pnpm run build
 # ============================================
 # Stage 4: Production
 # ============================================
-FROM node:20-alpine AS production
+FROM node:24-alpine AS production
 
 # Add labels
 LABEL org.opencontainers.image.title="X402 Payment Facilitator"

@@ -43,7 +43,7 @@
     "prepublishOnly": "npm run build"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "dependencies": {},
   "devDependencies": {
