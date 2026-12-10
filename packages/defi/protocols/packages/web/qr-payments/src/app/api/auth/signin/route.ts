@@ -7,7 +7,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import * as jose from 'jose';
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || 'agenti-jwt-secret-change-in-production'
+  process.env.JWT_SECRET || globalThis.crypto.randomUUID() + globalThis.crypto.randomUUID()
 );
 
 // Simple hash function for passwords (in production, use a proper KDF like Argon2)

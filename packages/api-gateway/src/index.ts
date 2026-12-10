@@ -7,6 +7,11 @@ import pinoHttp from 'pino-http';
 import pino from 'pino';
 import IORedis from 'ioredis';
 import jwt from 'jsonwebtoken';
+import { randomBytes } from 'node:crypto';
+
+// Without JWT_SECRET, verify against a random per-process secret so no token validates,
+// instead of accepting tokens signed with a secret that is public in this repository.
+const JWT_SECRET = process.env.JWT_SECRET || randomBytes(32).toString('hex');
 
 const logger = pino({
   level: 'info',
@@ -89,7 +94,7 @@ const authenticate = (req: AuthRequest, res: express.Response, next: express.Nex
   }
   
   try {
-    const decoded = jwt.verify(token, process.env.JWT_SECRET || 'secret') as AuthRequest['user'];
+    const decoded = jwt.verify(token, JWT_SECRET) as AuthRequest['user'];
     req.user = decoded;
     next();
   } catch {

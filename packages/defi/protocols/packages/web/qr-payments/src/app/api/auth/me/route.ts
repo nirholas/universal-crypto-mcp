@@ -8,7 +8,7 @@ import * as jose from 'jose';
 import { users } from '../signin/route';
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || 'agenti-jwt-secret-change-in-production'
+  process.env.JWT_SECRET || globalThis.crypto.randomUUID() + globalThis.crypto.randomUUID()
 );
 
 interface JWTPayload {

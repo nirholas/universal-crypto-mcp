@@ -19,7 +19,7 @@ export interface MCPUser {
 }
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || 'agenti-mcp-hosting-secret-key-change-in-production'
+  process.env.JWT_SECRET || globalThis.crypto.randomUUID() + globalThis.crypto.randomUUID()
 );
 
 export interface JWTPayload {

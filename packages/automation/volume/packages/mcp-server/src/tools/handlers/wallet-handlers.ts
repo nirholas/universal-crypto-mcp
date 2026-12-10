@@ -3,6 +3,7 @@
  * Real integration with @boosty/mcp-wallet-manager
  */
 
+import { randomBytes } from 'node:crypto';
 import { Connection, LAMPORTS_PER_SOL, PublicKey } from '@solana/web3.js';
 import type {
   WalletSwarmResult,
@@ -23,6 +24,17 @@ import {
   type DerivedWallet,
   type WalletBalance,
 } from '@boosty/mcp-wallet-manager';
+
+// The in-memory vault needs a password that passes its strength rules (mixed case,
+// digit, symbol). Without ENCRYPTION_KEY, use a random per-process one instead of a
+// default that is public in this repository; the vault does not outlive the process.
+let ephemeralVaultKey: string | null = null;
+
+function vaultEncryptionKey(): string {
+  if (process.env.ENCRYPTION_KEY) return process.env.ENCRYPTION_KEY;
+  ephemeralVaultKey ??= `${randomBytes(24).toString('base64')}Aa1!`;
+  return ephemeralVaultKey;
+}
 
 // Connection singleton
 let connection: Connection | null = null;
@@ -74,7 +86,7 @@ export async function createWalletSwarm(args: {
       masterWalletId = masterResult.wallet.id;
       
       // Store the mnemonic securely (encrypted)
-      const encryptionKey = process.env.ENCRYPTION_KEY || 'default-key-change-in-production';
+      const encryptionKey = vaultEncryptionKey();
       await keyVault.storeKey(
         masterWalletId,
         Buffer.from(masterResult.mnemonic),
@@ -90,7 +102,7 @@ export async function createWalletSwarm(args: {
     
     for (let i = 0; i < args.count; i++) {
       const derivationIndex = startIndex + i;
-      const encryptionKey = process.env.ENCRYPTION_KEY || 'default-key-change-in-production';
+      const encryptionKey = vaultEncryptionKey();
       const storedKey = await keyVault.getKey(masterWalletId, encryptionKey);
       
       if (!storedKey) {
