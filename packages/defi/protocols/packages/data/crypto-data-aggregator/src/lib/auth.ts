@@ -77,7 +77,7 @@ export interface MagicLinkToken {
 // =============================================================================
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.AUTH_SECRET || process.env.JWT_SECRET || 'your-secret-key-min-32-chars-long!'
+  process.env.AUTH_SECRET || process.env.JWT_SECRET || globalThis.crypto.randomUUID() + globalThis.crypto.randomUUID()
 );
 const SESSION_DURATION = 30 * 24 * 60 * 60 * 1000; // 30 days
 const MAGIC_LINK_DURATION = 15 * 60 * 1000; // 15 minutes

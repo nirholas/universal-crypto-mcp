@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import Fastify from 'fastify';
 import cors from '@fastify/cors';
 import helmet from '@fastify/helmet';
@@ -31,7 +32,7 @@ await fastify.register(rateLimit, {
 });
 
 await fastify.register(jwt, {
-  secret: process.env.JWT_SECRET || 'your-secret-key'
+  secret: process.env.JWT_SECRET || randomBytes(32).toString('hex')
 });
 
 await fastify.register(websocket);

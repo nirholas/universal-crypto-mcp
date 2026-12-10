@@ -12,7 +12,9 @@ import { UserRepository, ApiKeyRepository } from './db.js';
 import type { MCPHostingUser } from './types.js';
 
 // JWT configuration
-const JWT_SECRET = process.env.JWT_SECRET || 'agenti-mcp-hosting-secret-change-in-production';
+// Without JWT_SECRET, sign with a random per-process secret: tokens stop validating on restart
+// instead of being forgeable with a secret that is public in this repository.
+const JWT_SECRET = process.env.JWT_SECRET || crypto.randomBytes(32).toString('hex');
 const JWT_EXPIRES_IN = '7d';
 const BCRYPT_ROUNDS = 12;
 
