@@ -92,6 +92,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - `ALCHEMY_API_KEY`, `INFURA_PROJECT_ID` and `GOPLUS_API_KEY` from `server.json`, because no code reads them.
 
+## [1.1.4] - 2026-12-10
+
+### Security
+- The x402 gateway settles a payment through the facilitator before it releases a paid tool, claims each EIP-3009 authorization so one authorization buys one call, and re-checks amount, recipient and network before trusting a cached verification, whose key now includes the charge terms. Before, a tool was released after verification alone and a cached result for a cheap tool could cover a pricier one. Reported by @chenshj73 in #33 (fix: 8ba890d5).
+- `X402Client.pay()` accepts an `idempotencyKey`. A repeat of the same key for the same chain, recipient, amount and token returns the original result, a concurrent repeat joins the call in flight, and the key derives the EIP-3009 nonce so the token contract refuses a second settlement. `handlePaymentRequired` and `fetchWith402Handling` default the key to the server payment reference. Before, every retry signed and submitted a new authorization. Reported by @cv-scvd in #36 (fix: a121ad42).
+
 ## [0.1.0] - 2026-01-22
 
 ### Added
