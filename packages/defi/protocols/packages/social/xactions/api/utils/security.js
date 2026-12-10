@@ -10,41 +10,46 @@ const getEncryptionKey = () => {
   return crypto.createHash('sha256').update(secret).digest();
 };
 
+const GCM_PREFIX = 'gcm';
+
 /**
- * Encrypt sensitive data (like session cookies)
+ * Encrypt sensitive data (like session cookies) with AES-256-GCM.
+ * Output format: gcm:<12-byte iv hex>:<16-byte auth tag hex>:<ciphertext hex>
  */
 export function encrypt(text) {
   if (!text) return null;
-  
-  const iv = crypto.randomBytes(16);
-  const key = getEncryptionKey();
-  const cipher = crypto.createCipheriv('aes-256-cbc', key, iv);
-  
-  let encrypted = cipher.update(text, 'utf8', 'hex');
-  encrypted += cipher.final('hex');
-  
-  // Return IV + encrypted data
-  return iv.toString('hex') + ':' + encrypted;
+
+  const iv = crypto.randomBytes(12);
+  const cipher = crypto.createCipheriv('aes-256-gcm', getEncryptionKey(), iv);
+  const encrypted = Buffer.concat([cipher.update(text, 'utf8'), cipher.final()]);
+
+  return [GCM_PREFIX, iv.toString('hex'), cipher.getAuthTag().toString('hex'), encrypted.toString('hex')].join(':');
 }
 
 /**
- * Decrypt sensitive data
+ * Decrypt sensitive data. Reads the AES-256-GCM format written by encrypt()
+ * and the legacy unauthenticated AES-256-CBC format (iv:ciphertext) so values
+ * stored before the upgrade keep working. Re-encrypt legacy values on write.
  */
 export function decrypt(encryptedText) {
   if (!encryptedText) return null;
-  
+
   try {
-    const [ivHex, encrypted] = encryptedText.split(':');
-    if (!ivHex || !encrypted) return null;
-    
-    const iv = Buffer.from(ivHex, 'hex');
+    const parts = encryptedText.split(':');
     const key = getEncryptionKey();
-    const decipher = crypto.createDecipheriv('aes-256-cbc', key, iv);
-    
-    let decrypted = decipher.update(encrypted, 'hex', 'utf8');
-    decrypted += decipher.final('utf8');
-    
-    return decrypted;
+
+    if (parts[0] === GCM_PREFIX && parts.length === 4) {
+      const [, ivHex, tagHex, dataHex] = parts;
+      const decipher = crypto.createDecipheriv('aes-256-gcm', key, Buffer.from(ivHex, 'hex'));
+      decipher.setAuthTag(Buffer.from(tagHex, 'hex'));
+      return Buffer.concat([decipher.update(Buffer.from(dataHex, 'hex')), decipher.final()]).toString('utf8');
+    }
+
+    const [ivHex, encrypted] = parts;
+    if (parts.length !== 2 || !ivHex || !encrypted) return null;
+
+    const decipher = crypto.createDecipheriv('aes-256-cbc', key, Buffer.from(ivHex, 'hex'));
+    return decipher.update(encrypted, 'hex', 'utf8') + decipher.final('utf8');
   } catch (e) {
     console.error('Decryption failed:', e.message);
     return null;
