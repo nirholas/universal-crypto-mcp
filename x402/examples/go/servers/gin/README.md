@@ -218,7 +218,7 @@ See [Advanced Examples](../advanced/) for:
 
 ## Related Resources
 
-- [Gin Documentation](https://gin-gonic.com/docs/)
+- [Gin Documentation](https://gin-gonic.com/en/docs/)
 - [x402 Go Package Documentation](../../../../go/)
 - [Client Examples](../../clients/) — build clients that can make paid requests
 
