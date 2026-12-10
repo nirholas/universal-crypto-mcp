@@ -1,9 +1,50 @@
-# universal-crypto-mcp
+# Universal Crypto MCP
 
-> Universal MCP server for AI agents to interact with any* blockchain via natural language and plugins. Supports swaps, bridges, gas, staking, lending, and more across Ethereum, Arbitrum, Base, Polygon, BSC, and testnets. 
+> Universal Crypto MCP is a Model Context Protocol (MCP) server that gives AI agents such as Claude, ChatGPT and Cursor 720 tools for EVM blockchains: token swaps, bridges, DeFi lending and staking, market data, security checks and x402 payments, over stdio, HTTP or SSE. It is published on npm as @nirholas/universal-crypto-mcp and needs Node.js 22.20+ or 24.5+.
+
+Run it with `npx -y @nirholas/universal-crypto-mcp`. No API key is needed to start: public RPC endpoints and the free tiers of CoinGecko, DefiLlama, GoPlus and GeckoTerminal are used by default. A `PRIVATE_KEY` environment variable is needed only for write operations such as swaps and transfers; read-only tools work without it. The source is public on GitHub, but the LICENSE file says all rights reserved.
+
+## Start here
+
+- [Quick Start](https://mcp.giving/quick-start/): run the server with npx and connect Claude Desktop, Cursor or ChatGPT
+- [FAQ](https://mcp.giving/faq/): keys, licensing, supported clients, chains, safety
+- [Installation](https://mcp.giving/getting-started/installation/): install options and prerequisites
+- [Configuration](https://mcp.giving/mcp-server/configuration/): environment variables and options
+- [ChatGPT setup](https://mcp.giving/mcp-server/chatgpt-setup/): HTTP mode for ChatGPT Developer Mode
+
+## Tools
+
+- [Tool catalog](https://mcp.giving/tools/catalog/): the 720 tools by category
+- [Complete tools list](https://mcp.giving/mcp-server/tools-complete/): tools with descriptions
+- [Example prompts](https://mcp.giving/prompts/): prompts to copy and paste into an AI client
+- [Quick reference](https://mcp.giving/quick-reference/): the commands and tools used most
+
+## Guides
+
+- [Tutorials](https://mcp.giving/tutorials/): step-by-step workflows
+- [Security scanner tutorial](https://mcp.giving/tutorials/security-scanner/): check tokens and contracts before trading
+- [Cross-chain portfolio tutorial](https://mcp.giving/tutorials/cross-chain-portfolio/): track holdings across chains
+- [DeFi analytics tutorial](https://mcp.giving/tutorials/defi-analytics/): TVL, yields and protocol data
+- [Use cases](https://mcp.giving/use-cases/)
+- [Comparison](https://mcp.giving/comparison/): what it covers and when another tool fits better
+
+## x402 payments
+
+- [x402 overview](https://mcp.giving/x402/overview/): how AI agents pay for APIs over HTTP 402
+- [x402-deploy overview](https://mcp.giving/x402-deploy/overview/): put a paid x402 gateway in front of an API
+
+## Reference
+
+- [Architecture](https://mcp.giving/mcp-server/architecture/)
+- [Troubleshooting](https://mcp.giving/mcp-server/troubleshooting/)
+- [Complete guide](https://mcp.giving/complete-guide/): the whole documentation in one page
 
 ## Links
 
-- Repository: https://github.com/nirholas/universal-crypto-mcp
-- Author: https://github.com/nirholas
-- Full documentation: https://raw.githubusercontent.com/nirholas/universal-crypto-mcp/main/llms-full.txt
+- [GitHub repository](https://github.com/nirholas/universal-crypto-mcp)
+- [npm package](https://www.npmjs.com/package/@nirholas/universal-crypto-mcp)
+- [Security policy](https://github.com/nirholas/universal-crypto-mcp/security/policy)
+
+## Optional
+
+- [llms-full.txt](https://mcp.giving/llms-full.txt): this documentation as one plain-text file
