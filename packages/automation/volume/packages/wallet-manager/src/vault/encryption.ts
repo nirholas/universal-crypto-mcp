@@ -178,10 +178,17 @@ export function validatePassword(password: string, requireStrong: boolean = true
 }
 
 /**
+ * Cost parameters Node's scrypt used before deriveKey honored the config:
+ * N=16384, r=8, p=1. Vault entries written by older versions were derived with
+ * these, so decryptData still tries them when the configured cost fails.
+ */
+const LEGACY_SCRYPT_COST = { N: 16384, r: 8, p: 1 } as const;
+
+/**
  * Derive an encryption key from a password using scrypt
  * @param password - The password
  * @param salt - The salt buffer
- * @param config - Encryption configuration
+ * @param config - Encryption configuration (scryptN, scryptR and scryptP are applied)
  * @returns The derived key buffer
  */
 export async function deriveKey(
@@ -189,9 +196,34 @@ export async function deriveKey(
   salt: Buffer,
   config: EncryptionConfig = DEFAULT_ENCRYPTION_CONFIG
 ): Promise<Buffer> {
-  const derivedKey = await scryptAsync(password, salt, config.keyLength) as Buffer;
+  return scryptWithCost(password, salt, config.keyLength, {
+    N: config.scryptN,
+    r: config.scryptR,
+    p: config.scryptP,
+  });
+}
 
-  return derivedKey;
+async function scryptWithCost(
+  password: string,
+  salt: Buffer,
+  keyLength: number,
+  cost: { N: number; r: number; p: number }
+): Promise<Buffer> {
+  // Node rejects N * r above its default 32 MiB cap, so size the cap to this cost.
+  const maxmem = 256 * cost.N * cost.r;
+  return (await scryptAsync(password, salt, keyLength, { ...cost, maxmem })) as Buffer;
+}
+
+function openGcm(
+  key: Buffer,
+  algorithm: EncryptionConfig['algorithm'],
+  iv: Buffer,
+  authTag: Buffer,
+  encrypted: Buffer
+): Buffer {
+  const decipher = createDecipheriv(algorithm, key, iv);
+  decipher.setAuthTag(authTag);
+  return Buffer.concat([decipher.update(encrypted), decipher.final()]);
 }
 
 /**
@@ -263,17 +295,20 @@ export async function decryptData(
     offset += config.tagLength;
     const encrypted = combined.subarray(offset);
 
-    // Derive key
-    const derivedKey = await deriveKey(password, salt, config);
-
-    // Create decipher and decrypt
-    const decipher = createDecipheriv(config.algorithm, derivedKey, iv);
-    decipher.setAuthTag(authTag);
-
-    const decrypted = Buffer.concat([
-      decipher.update(encrypted),
-      decipher.final(),
-    ]);
+    // Derive the key at the configured cost. A GCM tag failure here means either
+    // a wrong password or an entry written before the cost was applied (N=16384),
+    // so retry once at the legacy cost before reporting failure.
+    let decrypted: Buffer;
+    try {
+      const derivedKey = await deriveKey(password, salt, config);
+      decrypted = openGcm(derivedKey, config.algorithm, iv, authTag, encrypted);
+    } catch (configuredCostError) {
+      if (config.scryptN === LEGACY_SCRYPT_COST.N && config.scryptR === LEGACY_SCRYPT_COST.r && config.scryptP === LEGACY_SCRYPT_COST.p) {
+        throw configuredCostError;
+      }
+      const legacyKey = await scryptWithCost(password, salt, config.keyLength, LEGACY_SCRYPT_COST);
+      decrypted = openGcm(legacyKey, config.algorithm, iv, authTag, encrypted);
+    }
 
     return new Uint8Array(decrypted);
   } catch (error) {
