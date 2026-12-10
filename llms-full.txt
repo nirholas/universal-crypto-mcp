@@ -1,18 +1,122 @@
-# universal-crypto-mcp
+# Universal Crypto MCP
 
-> Universal MCP server for AI agents to interact with any* blockchain via natural language and plugins. Supports swaps, bridges, gas, staking, lending, and more across Ethereum, Arbitrum, Base, Polygon, BSC, and testnets. 
+> Universal Crypto MCP is a Model Context Protocol (MCP) server that gives AI agents such as Claude, ChatGPT and Cursor 720 tools for EVM blockchains: token swaps, bridges, DeFi lending and staking, market data, security checks and x402 payments, over stdio, HTTP or SSE. It is published on npm as @nirholas/universal-crypto-mcp and needs Node.js 22.20+ or 24.5+.
 
-## Overview
+Site: https://mcp.giving
+Repository: https://github.com/nirholas/universal-crypto-mcp
+npm: https://www.npmjs.com/package/@nirholas/universal-crypto-mcp
+Author: nich (https://github.com/nirholas)
+License: all rights reserved (see the LICENSE file in the repository). The source is public on GitHub, but it is not under an open-source license.
 
-universal-crypto-mcp is an open-source project by nirholas. Universal MCP server for AI agents to interact with any* blockchain via natural language and plugins. Supports swaps, bridges, gas, staking, lending, and more across Ethereum, Arbitrum, Base, Polygon, BSC, and testnets. 
+## What it is
 
-## Repository
+An MCP server. An MCP client (Claude Desktop, Claude Code, Cursor, ChatGPT Developer Mode or any other MCP client) starts it, asks it for its tool list, and calls the tools on the user's behalf. The server registers 720 tools. The exact, current list is what a client receives from the MCP `tools/list` request.
 
-- URL: https://github.com/nirholas/universal-crypto-mcp
-- Language: TypeScript
-- License: MIT
-- Author: nirholas
+## Install and run
 
-## Contributing
+Requirements: Node.js 22.20+ or 24.5+.
 
-Contributions are welcome. See CONTRIBUTING.md for guidelines.
+```bash
+npx -y @nirholas/universal-crypto-mcp
+```
+
+Server modes:
+
+| Mode | Command | Use for |
+|------|---------|---------|
+| stdio | `npx -y @nirholas/universal-crypto-mcp` | Claude Desktop, Claude Code, Cursor |
+| HTTP | `npx -y @nirholas/universal-crypto-mcp --http` | ChatGPT Developer Mode (default port 3001, endpoint `/mcp`) |
+| SSE | `npx -y @nirholas/universal-crypto-mcp --sse` | legacy HTTP clients |
+
+Claude Code: `claude mcp add universal-crypto-mcp -- npx -y @nirholas/universal-crypto-mcp`
+
+Claude Desktop or Cursor configuration:
+
+```json
+{
+  "mcpServers": {
+    "universal-crypto-mcp": {
+      "command": "npx",
+      "args": ["-y", "@nirholas/universal-crypto-mcp@latest"],
+      "env": {
+        "PRIVATE_KEY": "your_private_key_here (optional, only for transactions)"
+      }
+    }
+  }
+}
+```
+
+ChatGPT Developer Mode: start the server with `--http`, then add `http://localhost:3001/mcp` as an app in ChatGPT settings.
+
+## Keys and configuration
+
+- No API key is required to start. Public RPC endpoints are used by default, and CoinGecko, DefiLlama, GoPlus and GeckoTerminal work on their free tiers.
+- `PRIVATE_KEY` is needed only for write operations (swaps, transfers, approvals). Without it the server is read-only. Use a dedicated wallet with a small balance.
+- Optional keys raise limits or unlock extra data: `COINGECKO_API_KEY`, `COINSTATS_API_KEY`, `LUNARCRUSH_API_KEY` (social sentiment), `CRYPTOPANIC_API_KEY` (news), `RUBIC_API_KEY` (cross-chain swap routes).
+- x402 payments use `X402_PRIVATE_KEY` and `X402_CHAIN` (for example base, ethereum, arbitrum or polygon).
+
+Feature availability without keys: token prices (CoinGecko free tier), DeFi analytics (DefiLlama), security checks (GoPlus), DEX analytics (GeckoTerminal) and basic cross-chain swaps work without a key. Social sentiment and crypto news need a LunarCrush or CryptoPanic key.
+
+## What the 720 tools cover
+
+- Swaps and DEX aggregation: 1inch, 0x, ParaSwap
+- Cross-chain bridges: LayerZero, Stargate, Wormhole
+- Gas prices and EIP-1559 suggestions across chains
+- Multicall batch reads and writes; events and logs
+- Security: GoPlus token and address security, honeypot checks, rug pull detection, dApp phishing detection
+- Staking and lending: Lido liquid staking, Aave and Compound positions and borrow rates
+- Price feeds: historical prices, TWAP, oracle aggregation
+- Portfolio and wallet tracking across chains; wallet analytics and whale tracking
+- Governance: Snapshot votes and on-chain proposals
+- Contract deployment (CREATE2, upgradeable proxies, verification) and smart contract interaction
+- MEV protection: Flashbots Protect, private transactions, bundle simulation
+- ENS: register, transfer, renew, records
+- Market data: CoinGecko and CoinStats prices, OHLCV, trending, categories, exchanges
+- DeFi analytics: DefiLlama TVL, yields, fees, bridges, stablecoins
+- Social sentiment: LunarCrush
+- DEX analytics: DexPaprika and GeckoTerminal pools, trades, OHLCV
+- Prediction markets: Polymarket
+- Technical indicators: 50+ (RSI, MACD, Bollinger Bands and more)
+- Alerts (price, whale, gas) and WebSocket streams
+- Signatures: message signing, signature verification, EIP-712
+- x402 payments: 14 x402 tools for paying and getting paid over HTTP 402
+
+## Supported networks
+
+EVM: Ethereum, BNB Smart Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, Fantom, zkSync Era, Linea, Scroll, Blast, Mode, Mantle, opBNB, and testnets. Multi-chain: Cosmos/IBC, Near, Sui, Aptos, Bitcoin, Litecoin, Solana, TON, XRP Ledger and THORChain.
+
+x402 payment networks use CAIP-2 identifiers, for example `eip155:8453` (Base), `eip155:42161` (Arbitrum), `eip155:1` (Ethereum), `eip155:137` (Polygon) and `solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp` (Solana mainnet).
+
+## FAQ
+
+**What is Universal Crypto MCP?** A Model Context Protocol server, published on npm as `@nirholas/universal-crypto-mcp`, that exposes 720 tools for EVM blockchains to AI clients such as Claude Desktop, Claude Code, Cursor and ChatGPT.
+
+**How do I run it?** `npx -y @nirholas/universal-crypto-mcp` starts it over stdio. Add `--http` for Streamable HTTP (ChatGPT Developer Mode) or `--sse` for legacy SSE clients.
+
+**Do I need a private key?** Only for write operations such as swaps and transfers (`PRIVATE_KEY`). Read-only tools work without one.
+
+**Do I need API keys?** No. Optional keys raise limits or unlock extra data.
+
+**Which Node.js versions are supported?** Node.js 22.20+ or 24.5+.
+
+**Is it free?** The npm package is free to download and run. The code is licensed all rights reserved, so ask the author before redistributing it or building a product on it.
+
+**How is it different from Crypto MCP Hub?** Universal Crypto MCP is one server with its own tools. Crypto MCP Hub (`@nirholas/crypto-mcp-hub`) is a separate package in the same repository that fronts many third-party crypto MCP servers behind one endpoint.
+
+## Documentation pages
+
+- Quick Start: https://mcp.giving/quick-start/
+- FAQ: https://mcp.giving/faq/
+- Configuration: https://mcp.giving/mcp-server/configuration/
+- ChatGPT setup: https://mcp.giving/mcp-server/chatgpt-setup/
+- Tool catalog: https://mcp.giving/tools/catalog/
+- Complete tools list: https://mcp.giving/mcp-server/tools-complete/
+- Example prompts: https://mcp.giving/prompts/
+- Tutorials: https://mcp.giving/tutorials/
+- x402 overview: https://mcp.giving/x402/overview/
+- Complete guide: https://mcp.giving/complete-guide/
+- Troubleshooting: https://mcp.giving/mcp-server/troubleshooting/
+
+## Security
+
+Report vulnerabilities through GitHub private vulnerability reporting: https://github.com/nirholas/universal-crypto-mcp/security/advisories/new
