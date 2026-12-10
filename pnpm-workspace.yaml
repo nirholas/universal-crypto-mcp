@@ -116,6 +116,7 @@ overrides:
   "jest-config>glob": "^14.0.6"
   "jest-runtime>glob": "^14.0.6"
   "test-exclude@6": "^8.0.0"
+  "css-what@<8.1.0": "^8.1.0"
 
 permissions:
   drizzle-kit:
