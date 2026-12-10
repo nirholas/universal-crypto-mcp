@@ -1,24 +1,56 @@
 /**
- * Quantum-Resistant Cryptography for Blockchain
- * 
- * Preparing for post-quantum era with:
- * - Lattice-based signatures (Dilithium)
- * - Hash-based signatures (SPHINCS+)
- * - Quantum-resistant key exchange
- * - Hybrid schemes (classical + post-quantum)
- * 
- * Future-proof blockchain security before quantum computers break ECDSA
+ * Quantum-resistant signatures for blockchain accounts.
+ *
+ * Real post-quantum signature schemes from @noble/post-quantum:
+ * - ML-DSA-65 (FIPS 204, lattice based, formerly Dilithium)
+ * - SLH-DSA-SHAKE-128s (FIPS 205, hash based, formerly SPHINCS+)
+ * - Falcon-512 (lattice based, compact; NIST FN-DSA is still a draft)
+ *
+ * Keys come from the platform CSPRNG. Signatures are verified for real, and a
+ * hybrid check requires a valid secp256k1 account signature AND a valid
+ * post-quantum signature from the key registered for that account.
+ *
+ * Post-quantum signatures cannot be aggregated like BLS, so multi-party
+ * approval is a threshold count of independently verified signatures.
  */
 
-import type { Address, Hash, Hex } from 'viem';
-import { keccak256, encodePacked } from 'viem';
+import { falcon512 } from '@noble/post-quantum/falcon.js';
+import { ml_dsa65 } from '@noble/post-quantum/ml-dsa.js';
+import { slh_dsa_shake_128s } from '@noble/post-quantum/slh-dsa.js';
+import type { Address, Hex } from 'viem';
+import {
+  bytesToHex,
+  concat,
+  hexToBytes,
+  isAddressEqual,
+  numberToBytes,
+  recoverMessageAddress,
+  stringToBytes,
+} from 'viem';
 
 export enum SignatureScheme {
-  DILITHIUM = 'dilithium', // Lattice-based
-  SPHINCS_PLUS = 'sphincs+', // Hash-based
-  FALCON = 'falcon', // Lattice-based (compact)
-  HYBRID_ECDSA = 'hybrid-ecdsa' // Classical + PQ
+  /** ML-DSA-65, FIPS 204 (lattice based). */
+  ML_DSA_65 = 'ml-dsa-65',
+  /** SLH-DSA-SHAKE-128s, FIPS 205 (hash based, small signatures, slow signing). */
+  SLH_DSA_SHAKE_128S = 'slh-dsa-shake-128s',
+  /** Falcon-512 (lattice based, compact signatures; pre-standard). */
+  FALCON_512 = 'falcon-512',
 }
+
+interface SchemeImpl {
+  keygen(): { publicKey: Uint8Array; secretKey: Uint8Array };
+  sign(message: Uint8Array, secretKey: Uint8Array): Uint8Array;
+  verify(signature: Uint8Array, message: Uint8Array, publicKey: Uint8Array): boolean;
+}
+
+const SCHEMES: Record<SignatureScheme, SchemeImpl> = {
+  [SignatureScheme.ML_DSA_65]: ml_dsa65,
+  [SignatureScheme.SLH_DSA_SHAKE_128S]: slh_dsa_shake_128s,
+  [SignatureScheme.FALCON_512]: falcon512,
+};
+
+/** Domain separation tag so these signatures cannot be replayed in another protocol. */
+const DOMAIN_TAG = stringToBytes('universal-crypto-mcp/quantum-resistant/v1');
 
 export interface QuantumKeyPair {
   publicKey: Hex;
@@ -34,173 +66,183 @@ export interface QuantumSignature {
   timestamp: bigint;
 }
 
+/** What actually gets signed: tag, scheme, 8-byte big-endian timestamp, message. */
+function signedPayload(message: Hex, scheme: SignatureScheme, timestamp: bigint): Uint8Array {
+  return concat([
+    DOMAIN_TAG,
+    stringToBytes(scheme),
+    numberToBytes(timestamp, { size: 8 }),
+    hexToBytes(message),
+  ]);
+}
+
+/**
+ * Verify a post-quantum signature. Returns false for any malformed input,
+ * wrong scheme, wrong key length or invalid signature, never throws.
+ * The public key inside the signature is only checked against
+ * `expectedPublicKey` when one is given: pin the key you trust.
+ */
+export function verifyQuantumSignature(
+  message: Hex,
+  signature: QuantumSignature,
+  expectedPublicKey?: Hex,
+): boolean {
+  try {
+    const scheme = SCHEMES[signature.scheme];
+    if (!scheme) return false;
+    if (expectedPublicKey !== undefined && expectedPublicKey.toLowerCase() !== signature.publicKey.toLowerCase()) {
+      return false;
+    }
+    return scheme.verify(
+      hexToBytes(signature.signature),
+      signedPayload(message, signature.scheme, signature.timestamp),
+      hexToBytes(signature.publicKey),
+    );
+  } catch {
+    return false;
+  }
+}
+
 export class QuantumResistantWallet {
   private keyPairs: Map<Address, QuantumKeyPair> = new Map();
   private signatureHistory: QuantumSignature[] = [];
-  
+
   /**
-   * Generate quantum-resistant key pair
+   * Generate a post-quantum key pair from the platform CSPRNG and register it
+   * for the account address. Replaces any key pair already registered.
    */
   generateKeyPair(
-    scheme: SignatureScheme = SignatureScheme.DILITHIUM,
-    address: Address
+    scheme: SignatureScheme = SignatureScheme.ML_DSA_65,
+    address: Address,
   ): QuantumKeyPair {
-    // Simplified key generation
-    // Real implementation would use actual PQ libraries
+    const impl = SCHEMES[scheme];
+    if (!impl) throw new Error(`Unsupported signature scheme: ${scheme}`);
+
+    const { publicKey, secretKey } = impl.keygen();
     const keyPair: QuantumKeyPair = {
-      publicKey: this.generatePublicKey(scheme, address),
-      privateKey: this.generatePrivateKey(scheme, address),
+      publicKey: bytesToHex(publicKey),
+      privateKey: bytesToHex(secretKey),
       scheme,
-      generation: BigInt(Date.now())
+      generation: 1n,
     };
-    
+
     this.keyPairs.set(address, keyPair);
     return keyPair;
   }
-  
-  /**
-   * Sign message with quantum-resistant signature
-   */
-  sign(
-    message: Hex,
-    address: Address,
-    timestamp: bigint
-  ): QuantumSignature {
+
+  /** Sign a message with the post-quantum key registered for the address. */
+  sign(message: Hex, address: Address, timestamp: bigint): QuantumSignature {
     const keyPair = this.keyPairs.get(address);
     if (!keyPair) throw new Error('Key pair not found');
-    
+
     const signature: QuantumSignature = {
-      signature: this.generateSignature(message, keyPair),
+      signature: bytesToHex(
+        SCHEMES[keyPair.scheme].sign(
+          signedPayload(message, keyPair.scheme, timestamp),
+          hexToBytes(keyPair.privateKey),
+        ),
+      ),
       scheme: keyPair.scheme,
       publicKey: keyPair.publicKey,
-      timestamp
+      timestamp,
     };
-    
+
     this.signatureHistory.push(signature);
     return signature;
   }
-  
+
   /**
-   * Verify quantum-resistant signature
+   * Verify a post-quantum signature. Pass `expectedPublicKey` (or use
+   * verifyHybrid, which pins the registered key) so a signature made with an
+   * attacker's own key is not accepted.
    */
-  verify(
-    message: Hex,
-    signature: QuantumSignature
-  ): boolean {
-    // Simplified verification
-    // Real implementation would use PQ verification algorithms
-    return this.verifySignature(message, signature);
+  verify(message: Hex, signature: QuantumSignature, expectedPublicKey?: Hex): boolean {
+    return verifyQuantumSignature(message, signature, expectedPublicKey);
   }
-  
+
   /**
-   * Hybrid signing: classical ECDSA + post-quantum
+   * Hybrid signing: pair an existing secp256k1 account signature (EIP-191
+   * personal_sign over the raw message bytes) with a post-quantum signature.
    */
   hybridSign(
     message: Hex,
     address: Address,
     ecdsaSignature: Hex,
-    timestamp: bigint
+    timestamp: bigint,
   ): { ecdsa: Hex; quantum: QuantumSignature } {
-    const quantumSig = this.sign(message, address, timestamp);
-    
     return {
       ecdsa: ecdsaSignature,
-      quantum: quantumSig
+      quantum: this.sign(message, address, timestamp),
     };
   }
-  
+
   /**
-   * Verify hybrid signature (both must be valid)
+   * Verify a hybrid signature. Both must hold: the secp256k1 signature must
+   * recover to `address`, and the post-quantum signature must verify under the
+   * key registered for that same address.
    */
-  verifyHybrid(
+  async verifyHybrid(
     message: Hex,
     ecdsaSignature: Hex,
-    quantumSignature: QuantumSignature
-  ): boolean {
-    // Both signatures must be valid
-    const ecdsaValid = this.verifyECDSA(message, ecdsaSignature);
-    const quantumValid = this.verify(message, quantumSignature);
-    
-    return ecdsaValid && quantumValid;
-  }
-  
-  /**
-   * Aggregate multiple quantum signatures (for multi-sig)
-   */
-  aggregateSignatures(
-    signatures: QuantumSignature[],
-    threshold: number
-  ): QuantumSignature {
-    if (signatures.length < threshold) {
-      throw new Error(`Need at least ${threshold} signatures`);
+    quantumSignature: QuantumSignature,
+    address: Address,
+  ): Promise<boolean> {
+    const registered = this.keyPairs.get(address);
+    if (!registered) return false;
+    if (!this.verify(message, quantumSignature, registered.publicKey)) return false;
+
+    try {
+      const signer = await recoverMessageAddress({
+        message: { raw: message },
+        signature: ecdsaSignature,
+      });
+      return isAddressEqual(signer, address);
+    } catch {
+      return false;
     }
-    
-    // Simplified aggregation
-    // Real implementation would use signature aggregation schemes
-    const aggregated = keccak256(
-      encodePacked(
-        ['bytes[]'],
-        [signatures.map(s => s.signature)]
-      )
-    ) as Hex;
-    
-    return {
-      signature: aggregated,
-      scheme: signatures[0].scheme,
-      publicKey: '0x' as Hex, // Aggregated public key
-      timestamp: signatures[0].timestamp
-    };
   }
-  
+
   /**
-   * Key rotation for forward secrecy
+   * Threshold approval: true when at least `threshold` distinct trusted public
+   * keys have a valid signature over the message. Each signature is verified
+   * independently, a key is counted once, and unknown keys are ignored.
    */
+  verifyThreshold(
+    message: Hex,
+    signatures: QuantumSignature[],
+    trustedPublicKeys: Hex[],
+    threshold: number,
+  ): boolean {
+    if (!Number.isInteger(threshold) || threshold < 1) {
+      throw new Error('threshold must be a positive integer');
+    }
+    const trusted = new Set(trustedPublicKeys.map((key) => key.toLowerCase()));
+    const approved = new Set<string>();
+
+    for (const signature of signatures) {
+      const key = signature.publicKey.toLowerCase();
+      if (!trusted.has(key) || approved.has(key)) continue;
+      if (this.verify(message, signature, signature.publicKey)) approved.add(key);
+    }
+
+    return approved.size >= threshold;
+  }
+
+  /** Replace the key pair for an address with a fresh one, keeping its scheme. */
   rotateKey(address: Address): QuantumKeyPair {
     const oldKeyPair = this.keyPairs.get(address);
     if (!oldKeyPair) throw new Error('No existing key pair');
-    
-    // Generate new key pair with incremented generation
+
     const newKeyPair = this.generateKeyPair(oldKeyPair.scheme, address);
     newKeyPair.generation = oldKeyPair.generation + 1n;
-    
+
     return newKeyPair;
   }
-  
-  private generatePublicKey(scheme: SignatureScheme, address: Address): Hex {
-    // Simplified - real implementation would use actual PQ algorithms
-    return keccak256(
-      encodePacked(['string', 'address'], [scheme, address])
-    ) as Hex;
-  }
-  
-  private generatePrivateKey(scheme: SignatureScheme, address: Address): Hex {
-    // Simplified - real implementation would use secure random generation
-    return keccak256(
-      encodePacked(['string', 'address', 'string'], [scheme, address, 'private'])
-    ) as Hex;
-  }
-  
-  private generateSignature(message: Hex, keyPair: QuantumKeyPair): Hex {
-    // Simplified - real implementation would use actual PQ signing
-    return keccak256(
-      encodePacked(['bytes', 'bytes'], [message, keyPair.privateKey])
-    ) as Hex;
-  }
-  
-  private verifySignature(message: Hex, signature: QuantumSignature): boolean {
-    // Simplified - real implementation would use actual PQ verification
-    return signature.signature.length > 0;
-  }
-  
-  private verifyECDSA(message: Hex, signature: Hex): boolean {
-    // Simplified ECDSA verification
-    return signature.length > 0;
-  }
-  
+
   getKeyPair(address: Address): QuantumKeyPair | undefined {
     return this.keyPairs.get(address);
   }
-  
+
   getSignatureHistory(): QuantumSignature[] {
     return this.signatureHistory;
   }
