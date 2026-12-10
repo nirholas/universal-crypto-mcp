@@ -45,3 +45,39 @@ describe('session encryption', () => {
     expect(decrypt('not-a-ciphertext')).toBeNull();
   });
 });
+
+describe('missing JWT_SECRET', () => {
+  function withEnv(env, fn) {
+    const saved = { NODE_ENV: process.env.NODE_ENV, JWT_SECRET: process.env.JWT_SECRET };
+    for (const [key, value] of Object.entries(env)) {
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
+    }
+    try {
+      return fn();
+    } finally {
+      for (const [key, value] of Object.entries(saved)) {
+        if (value === undefined) delete process.env[key];
+        else process.env[key] = value;
+      }
+    }
+  }
+
+  it('refuses to encrypt with the built-in development key in production', () => {
+    withEnv({ NODE_ENV: 'production', JWT_SECRET: undefined }, () => {
+      expect(() => encrypt('auth_token=abc123')).toThrow('JWT_SECRET must be set in production');
+    });
+  });
+
+  it('still works without configuration outside production', () => {
+    withEnv({ NODE_ENV: 'development', JWT_SECRET: undefined }, () => {
+      expect(decrypt(encrypt('dev-cookie'))).toBe('dev-cookie');
+    });
+  });
+
+  it('encrypts in production when JWT_SECRET is set', () => {
+    withEnv({ NODE_ENV: 'production', JWT_SECRET: 'a-long-random-production-secret-value' }, () => {
+      expect(decrypt(encrypt('prod-cookie'))).toBe('prod-cookie');
+    });
+  });
+});

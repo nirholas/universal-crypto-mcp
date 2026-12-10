@@ -9,11 +9,19 @@ const router = express.Router();
 const prisma = new PrismaClient();
 
 // Encryption helpers for session cookies
-const ENCRYPTION_KEY = process.env.SESSION_SECRET || process.env.JWT_SECRET || 'default-key-change-in-production';
+// A missing secret is a deployment error in production: the development default is public.
+function getEncryptionKey() {
+  const secret = process.env.SESSION_SECRET || process.env.JWT_SECRET;
+  if (secret) return secret;
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error('SESSION_SECRET or JWT_SECRET must be set in production');
+  }
+  return 'default-key-change-in-production';
+}
 const ALGORITHM = 'aes-256-gcm';
 
 function encrypt(text) {
-  const key = crypto.scryptSync(ENCRYPTION_KEY, 'salt', 32);
+  const key = crypto.scryptSync(getEncryptionKey(), 'salt', 32);
   const iv = crypto.randomBytes(16);
   const cipher = crypto.createCipheriv(ALGORITHM, key, iv);
   let encrypted = cipher.update(text, 'utf8', 'hex');
@@ -26,7 +34,7 @@ function decrypt(encryptedData) {
   try {
     const parts = encryptedData.split(':');
     if (parts.length !== 3) return null;
-    const key = crypto.scryptSync(ENCRYPTION_KEY, 'salt', 32);
+    const key = crypto.scryptSync(getEncryptionKey(), 'salt', 32);
     const iv = Buffer.from(parts[0], 'hex');
     const authTag = Buffer.from(parts[1], 'hex');
     const encrypted = parts[2];

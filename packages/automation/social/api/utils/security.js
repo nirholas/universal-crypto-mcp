@@ -4,9 +4,22 @@
 
 import crypto from 'crypto';
 
+/**
+ * The built-in secrets below exist only so local development works without
+ * configuration. In production a missing JWT_SECRET is a deployment error:
+ * anything encrypted or signed with a secret published in this repository is
+ * readable and forgeable by anyone.
+ */
+function developmentSecret(value) {
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error('JWT_SECRET must be set in production');
+  }
+  return value;
+}
+
 // Encryption key derived from JWT_SECRET
 const getEncryptionKey = () => {
-  const secret = process.env.JWT_SECRET || 'xactions-default-key';
+  const secret = process.env.JWT_SECRET || developmentSecret('xactions-default-key');
   return crypto.createHash('sha256').update(secret).digest();
 };
 
@@ -78,7 +91,7 @@ export function escapeHtml(str) {
  * Generate CSRF token
  */
 export function generateCsrfToken(sessionId) {
-  const secret = process.env.JWT_SECRET || 'xactions-csrf';
+  const secret = process.env.JWT_SECRET || developmentSecret('xactions-csrf');
   return crypto
     .createHmac('sha256', secret)
     .update(sessionId + Date.now().toString())
