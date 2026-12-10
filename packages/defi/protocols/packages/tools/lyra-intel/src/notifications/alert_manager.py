@@ -197,7 +197,7 @@ class AlertManager:
         import hashlib
         
         parts = [rule_name] + [f"{k}={v}" for k, v in sorted(labels.items())]
-        return hashlib.md5("|".join(parts).encode()).hexdigest()[:16]
+        return hashlib.md5("|".join(parts).encode(), usedforsecurity=False).hexdigest()[:16]
     
     def _is_silenced(self, alert: Alert) -> bool:
         """Check if alert matches any silence rule."""

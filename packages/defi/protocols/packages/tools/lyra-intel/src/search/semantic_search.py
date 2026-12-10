@@ -174,7 +174,7 @@ class SemanticSearch:
                 content = "\n".join(lines[line_start-1:line_end])
             
             # Create document ID
-            doc_id = hashlib.md5(f"{file_path}::{name}::{line_start}".encode()).hexdigest()
+            doc_id = hashlib.md5(f"{file_path}::{name}::{line_start}".encode(), usedforsecurity=False).hexdigest()
             
             # Create text for embedding (combine name, docstring, content)
             embed_text = f"{name} {docstring} {content}"

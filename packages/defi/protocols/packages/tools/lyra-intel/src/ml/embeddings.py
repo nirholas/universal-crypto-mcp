@@ -149,7 +149,7 @@ class EmbeddingGenerator:
 
         for token in tokens:
             # Hash token to get bucket
-            hash_val = int(hashlib.md5(token.encode()).hexdigest(), 16)
+            hash_val = int(hashlib.md5(token.encode(), usedforsecurity=False).hexdigest(), 16)
             bucket = hash_val % self.dimension
             # Use another hash for sign
             sign = 1 if (hash_val // self.dimension) % 2 == 0 else -1

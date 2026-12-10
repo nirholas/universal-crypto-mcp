@@ -53,7 +53,7 @@ class LSTMPredictor:
     def _get_cache_key(self, method: str, *args) -> str:
         """Generate cache key"""
         key_str = f"{method}:{':'.join(str(a) for a in args)}"
-        return hashlib.md5(key_str.encode()).hexdigest()
+        return hashlib.md5(key_str.encode(), usedforsecurity=False).hexdigest()
     
     def _get_current_price(self, asset: str) -> float:
         """Get current price with small variance"""
