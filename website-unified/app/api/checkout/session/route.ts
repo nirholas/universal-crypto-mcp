@@ -88,7 +88,7 @@ interface CheckoutSession {
 async function createCheckoutSession(params: CheckoutSessionParams): Promise<CheckoutSession> {
   // TODO: Implement actual session creation
   // Generate unique session ID
-  const sessionId = `cs_${Date.now()}_${Math.random().toString(36).slice(2)}`;
+  const sessionId = `cs_${Date.now()}_${crypto.randomUUID().replace(/-/g, '')}`;
   
   return {
     id: sessionId,

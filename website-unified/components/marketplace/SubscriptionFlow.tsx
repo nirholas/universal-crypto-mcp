@@ -28,7 +28,7 @@ export function SubscriptionFlow({ service, onClose, onSuccess }: SubscriptionFl
     setIsProcessing(true);
     // Simulate API key generation
     await new Promise((resolve) => setTimeout(resolve, 1500));
-    const generatedKey = `sk_live_${Math.random().toString(36).substr(2, 32)}`;
+    const generatedKey = `sk_live_${crypto.randomUUID().replace(/-/g, '')}${crypto.randomUUID().replace(/-/g, '').slice(0, 16)}`;
     setApiKey(generatedKey);
     setStep('success');
     setIsProcessing(false);

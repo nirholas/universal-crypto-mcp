@@ -1,3 +1,4 @@
+import { randomBytes } from "node:crypto";
 import { Context, Next } from "hono";
 import { createMiddleware } from "hono/factory";
 import { HTTPException } from "hono/http-exception";
@@ -111,9 +112,8 @@ export async function verifySiweMessage(
     };
 
     // Generate session token
-    const token = Buffer.from(
-      `${user.id}:${now}:${Math.random().toString(36).slice(2)}`
-    ).toString("base64url");
+    // Bearer token: 256 bits from the CSPRNG, unrelated to the user id or the clock.
+    const token = randomBytes(32).toString("base64url");
 
     // Store session in Redis
     await redis.setex(

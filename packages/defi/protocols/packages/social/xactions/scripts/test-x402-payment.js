@@ -23,6 +23,7 @@ import { config } from 'dotenv';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 import { existsSync } from 'fs';
+import { randomBytes } from 'crypto';
 
 // Load environment variables
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -155,7 +156,7 @@ const mockPayment = {
     value: '1000000', // 1 USDC (6 decimals)
     validAfter: 0,
     validBefore: Math.floor(Date.now() / 1000) + 3600, // 1 hour
-    nonce: '0x' + Math.random().toString(16).slice(2).padEnd(64, '0'),
+    nonce: '0x' + randomBytes(32).toString('hex'),
   },
 };
 

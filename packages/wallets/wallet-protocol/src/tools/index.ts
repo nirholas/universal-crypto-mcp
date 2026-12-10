@@ -5,6 +5,7 @@
  * @license MIT
  */
 
+import { randomUUID } from "node:crypto"
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
 import { Logger } from "../utils/logger.js"
@@ -88,7 +89,7 @@ export function registerWalletConnectTools(server: McpServer) {
     },
     async (params) => {
       try {
-        const sessionId = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`
+        const sessionId = `session_${Date.now()}_${randomUUID().replace(/-/g, '')}`
         
         const session = {
           id: sessionId,

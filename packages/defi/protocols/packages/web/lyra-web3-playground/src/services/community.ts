@@ -1029,11 +1029,23 @@ export async function submitTutorial(tutorial: {
 // UTILITIES
 // =============================================================================
 
+/**
+ * Uniform random index in [0, max) from the platform CSPRNG (rejection sampling, no modulo bias).
+ */
+function secureRandomIndex(max: number): number {
+  const limit = 0x100000000 - (0x100000000 % max);
+  const buf = new Uint32Array(1);
+  do {
+    globalThis.crypto.getRandomValues(buf);
+  } while (buf[0] >= limit);
+  return buf[0] % max;
+}
+
 function generateShareToken(): string {
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
   let token = '';
   for (let i = 0; i < 12; i++) {
-    token += chars.charAt(Math.floor(Math.random() * chars.length));
+    token += chars.charAt(secureRandomIndex(chars.length));
   }
   return token;
 }

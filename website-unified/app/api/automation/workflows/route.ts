@@ -441,8 +441,8 @@ export async function POST(request: NextRequest) {
 
     // Generate webhook ID if needed
     if (data.trigger.type === 'webhook' && !data.trigger.config.webhookId) {
-      data.trigger.config.webhookId = `whk_${Math.random().toString(36).substr(2, 16)}`;
-      data.trigger.config.secret = `sec_${Math.random().toString(36).substr(2, 32)}`;
+      data.trigger.config.webhookId = `whk_${crypto.randomUUID().replace(/-/g, '').slice(0, 24)}`;
+      data.trigger.config.secret = `sec_${crypto.randomUUID().replace(/-/g, '')}${crypto.randomUUID().replace(/-/g, '')}`;
     }
 
     // Assign IDs to actions

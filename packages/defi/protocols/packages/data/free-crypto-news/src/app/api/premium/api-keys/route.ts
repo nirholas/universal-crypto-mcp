@@ -97,6 +97,18 @@ async function countKeys(): Promise<number> {
 }
 
 /**
+ * Uniform random index in [0, max) from the platform CSPRNG (rejection sampling, no modulo bias).
+ */
+function secureRandomIndex(max: number): number {
+  const limit = 0x100000000 - (0x100000000 % max);
+  const buf = new Uint32Array(1);
+  do {
+    globalThis.crypto.getRandomValues(buf);
+  } while (buf[0] >= limit);
+  return buf[0] % max;
+}
+
+/**
  * Generate a secure API key
  */
 function generateAPIKey(): string {
@@ -104,7 +116,7 @@ function generateAPIKey(): string {
   const prefix = 'fcn_'; // free-crypto-news
   let key = prefix;
   for (let i = 0; i < 32; i++) {
-    key += chars.charAt(Math.floor(Math.random() * chars.length));
+    key += chars.charAt(secureRandomIndex(chars.length));
   }
   return key;
 }
@@ -113,7 +125,7 @@ function generateAPIKey(): string {
  * Generate a unique ID
  */
 function generateId(): string {
-  return `key_${Date.now()}_${Math.random().toString(36).slice(2, 9)}`;
+  return `key_${Date.now()}_${globalThis.crypto.randomUUID().replace(/-/g, '').slice(0, 7)}`;
 }
 
 /**

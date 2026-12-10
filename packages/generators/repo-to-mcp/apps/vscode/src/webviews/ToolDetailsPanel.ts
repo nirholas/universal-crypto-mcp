@@ -5,6 +5,7 @@
  */
 
 import * as vscode from 'vscode';
+import { randomInt } from 'crypto';
 import { ConversionResult } from '../utils/storage';
 // Inline style function to avoid module resolution issues
 function getWebviewStyles(): string {
@@ -418,7 +419,7 @@ function getNonce(): string {
   let text = '';
   const possible = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
   for (let i = 0; i < 32; i++) {
-    text += possible.charAt(Math.floor(Math.random() * possible.length));
+    text += possible.charAt(randomInt(possible.length));
   }
   return text;
 }
