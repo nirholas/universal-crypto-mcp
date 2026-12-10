@@ -9,6 +9,7 @@ package gin
 import (
 	"bufio"
 	"crypto/tls"
+	"crypto/x509"
 	"fmt"
 	"html/template"
 	"io"
@@ -35,12 +36,15 @@ func testRequest(t *testing.T, params ...string) {
 		t.Fatal("url cannot be empty")
 	}
 
-	tr := &http.Transport{
-		TLSClientConfig: &tls.Config{
-			InsecureSkipVerify: true,
-		},
+	// Verify the server certificate against the test certificate used by RunTLS
+	// instead of skipping verification.
+	roots := x509.NewCertPool()
+	if certPEM, readErr := os.ReadFile("./testdata/certificate/cert.pem"); readErr == nil {
+		roots.AppendCertsFromPEM(certPEM)
 	}
-	client := &http.Client{Transport: tr}
+	client := &http.Client{Transport: &http.Transport{
+		TLSClientConfig: &tls.Config{RootCAs: roots, MinVersion: tls.VersionTLS12},
+	}}
 
 	resp, err := client.Get(params[0])
 	require.NoError(t, err)

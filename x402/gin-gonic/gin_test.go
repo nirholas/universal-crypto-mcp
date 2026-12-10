@@ -178,14 +178,8 @@ func TestLoadHTMLGlobUsingTLS(t *testing.T) {
 	)
 	defer ts.Close()
 
-	// Use InsecureSkipVerify for avoiding `x509: certificate signed by unknown authority` error
-	tr := &http.Transport{
-		TLSClientConfig: &tls.Config{
-			InsecureSkipVerify: true,
-		},
-	}
-	client := &http.Client{Transport: tr}
-	res, err := client.Get(ts.URL + "/test")
+	// ts.Client() trusts the httptest server's own certificate, so verification stays on.
+	res, err := ts.Client().Get(ts.URL + "/test")
 	if err != nil {
 		t.Error(err)
 	}
@@ -296,14 +290,8 @@ func TestLoadHTMLFilesUsingTLS(t *testing.T) {
 	)
 	defer ts.Close()
 
-	// Use InsecureSkipVerify for avoiding `x509: certificate signed by unknown authority` error
-	tr := &http.Transport{
-		TLSClientConfig: &tls.Config{
-			InsecureSkipVerify: true,
-		},
-	}
-	client := &http.Client{Transport: tr}
-	res, err := client.Get(ts.URL + "/test")
+	// ts.Client() trusts the httptest server's own certificate, so verification stays on.
+	res, err := ts.Client().Get(ts.URL + "/test")
 	if err != nil {
 		t.Error(err)
 	}
@@ -405,14 +393,8 @@ func TestLoadHTMLFSUsingTLS(t *testing.T) {
 	)
 	defer ts.Close()
 
-	// Use InsecureSkipVerify for avoiding `x509: certificate signed by unknown authority` error
-	tr := &http.Transport{
-		TLSClientConfig: &tls.Config{
-			InsecureSkipVerify: true,
-		},
-	}
-	client := &http.Client{Transport: tr}
-	res, err := client.Get(ts.URL + "/test")
+	// ts.Client() trusts the httptest server's own certificate, so verification stays on.
+	res, err := ts.Client().Get(ts.URL + "/test")
 	if err != nil {
 		t.Error(err)
 	}
