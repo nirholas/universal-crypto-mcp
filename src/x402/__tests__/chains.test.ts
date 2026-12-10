@@ -20,10 +20,11 @@ describe('Chains Configuration', () => {
 
   describe('CAIP-2 identifiers', () => {
     it('should have valid CAIP-2 format for all chains', () => {
-      const caip2Regex = /^eip155:\d+$/;
+      const evmRegex = /^eip155:\d+$/;
+      const svmRegex = /^solana:[1-9A-HJ-NP-Za-km-z]{32}$/;
 
-      for (const [chain, info] of Object.entries(SUPPORTED_CHAINS)) {
-        expect(info.caip2).toMatch(caip2Regex);
+      for (const info of Object.values(SUPPORTED_CHAINS)) {
+        expect(info.caip2).toMatch(info.chainType === 'svm' ? svmRegex : evmRegex);
       }
     });
 
@@ -86,7 +87,8 @@ describe('Chains Configuration', () => {
     });
 
     it('should parse all supported chain CAIP-2 identifiers', () => {
-      for (const [chain, info] of Object.entries(SUPPORTED_CHAINS)) {
+      for (const info of Object.values(SUPPORTED_CHAINS)) {
+        if (info.chainType === 'svm') continue;
         const parsed = parseCAIP2(info.caip2);
         expect(parsed).not.toBeNull();
         expect(parsed?.namespace).toBe('eip155');
@@ -421,11 +423,12 @@ describe('Chains Configuration', () => {
   // ============================================================================
 
   describe('chain compatibility', () => {
-    it('should have same chains in SUPPORTED_CHAINS and NETWORKS', () => {
-      const supportedChains = Object.keys(SUPPORTED_CHAINS);
-      const networkChains = Object.keys(NETWORKS);
-
-      expect(supportedChains.sort()).toEqual(networkChains.sort());
+    it('should configure every SDK network in SUPPORTED_CHAINS with the same chain ID', () => {
+      for (const [chain, network] of Object.entries(NETWORKS)) {
+        const supported = SUPPORTED_CHAINS[chain as keyof typeof SUPPORTED_CHAINS];
+        expect(supported, chain).toBeDefined();
+        expect(supported.caip2).toBe(`eip155:${network.chainId}`);
+      }
     });
 
     it('should have bidirectional chain ID mapping', () => {

@@ -360,7 +360,8 @@ describe("Network Module", () => {
       await mockPublicClient.getChainId()
       const latency = Date.now() - startTime
 
-      expect(latency).toBeGreaterThanOrEqual(50)
+      // Node can fire a 50 ms timer a millisecond or two early by Date.now().
+      expect(latency).toBeGreaterThanOrEqual(45)
     })
   })
 
