@@ -1,7 +1,6 @@
-import { uid } from '../../utils/uid.js'
-
 /**
- * @description Generates random EIP-4361 nonce.
+ * @description Generates a random EIP-4361 nonce from a cryptographically
+ * secure source.
  *
  * @example
  * const nonce = generateNonce()
@@ -11,5 +10,6 @@ import { uid } from '../../utils/uid.js'
  * @returns A randomly generated EIP-4361 nonce.
  */
 export function generateSiweNonce(): string {
-  return uid(96)
+  const bytes = crypto.getRandomValues(new Uint8Array(48))
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('')
 }
