@@ -3,7 +3,7 @@
 #   docker run -p 8787:8787 -e HUB_AUTH_TOKEN=$(openssl rand -hex 24) --env-file .env crypto-mcp-hub
 # Upstream servers are fetched on first use (npx / uvx) and cached in the
 # container; mount a volume on /home/hub/.cache to keep that cache across runs.
-FROM node:22-bookworm-slim
+FROM node:24-trixie-slim
 
 COPY --from=ghcr.io/astral-sh/uv:0.9.5 /uv /uvx /usr/local/bin/
 RUN apt-get update \
