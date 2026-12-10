@@ -5,6 +5,7 @@
  */
 
 import * as vscode from 'vscode';
+import { randomInt } from 'crypto';
 import { StorageService, ConversionResult } from '../utils/storage';
 import { HistoryProvider } from '../views/historyProvider';
 import { performConversion } from '../commands/convertFromUrl';
@@ -295,7 +296,7 @@ function getNonce(): string {
   let text = '';
   const possible = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
   for (let i = 0; i < 32; i++) {
-    text += possible.charAt(Math.floor(Math.random() * possible.length));
+    text += possible.charAt(randomInt(possible.length));
   }
   return text;
 }

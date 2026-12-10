@@ -7,7 +7,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import type { Address, Hex } from "viem"
 import { namehash, labelhash, normalize } from "viem/ens"
-import { keccak256, toHex, encodeFunctionData, parseEther, formatEther } from "viem"
+import { toHex, encodeFunctionData, parseEther, formatEther } from "viem"
 import { privateKeyToAccount } from "viem/accounts"
 import { z } from "zod"
 
@@ -553,8 +553,8 @@ export function registerDomainsTools(server: McpServer) {
 
         const totalPrice = basePrice + premium
 
-        // Generate random secret for commit-reveal
-        const secret = keccak256(toHex(Date.now().toString() + Math.random().toString()))
+        // 32 bytes from the platform CSPRNG: the secret hides the name until the reveal, so it must be unpredictable
+        const secret = toHex(crypto.getRandomValues(new Uint8Array(32)))
 
         // Get minimum commitment age
         const minCommitmentAge = await publicClient.readContract({

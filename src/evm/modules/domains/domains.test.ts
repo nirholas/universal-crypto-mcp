@@ -694,4 +694,40 @@ describe("Domains Module Tools", () => {
       expect(data.results[0].ensName).toBeNull()
     })
   })
+
+  describe("register_ens_name commit secret", () => {
+    const COMMITMENT = `0x${"11".repeat(32)}`
+
+    const commitOnce = async () => {
+      mockPublicClient.readContract.mockImplementation(async ({ functionName }: { functionName: string }) => {
+        if (functionName === "available") return true
+        if (functionName === "rentPrice") return [1n, 0n]
+        if (functionName === "minCommitmentAge") return 60n
+        if (functionName === "makeCommitment") return COMMITMENT
+        throw new Error(`unexpected call ${functionName}`)
+      })
+      mockPublicClient.waitForTransactionReceipt = vi.fn().mockResolvedValue({})
+
+      const tool = registeredTools.get("register_ens_name")
+      const result = await tool!.handler({
+        name: "pq-test-name",
+        duration: 31536000,
+        privateKey: `0x${"22".repeat(32)}`
+      })
+      return JSON.parse(result.content[0].text)
+    }
+
+    it("draws the commit-reveal secret from the CSPRNG as 32 random bytes", async () => {
+      const randomSpy = vi.spyOn(globalThis.crypto, "getRandomValues")
+
+      const first = await commitOnce()
+      const second = await commitOnce()
+
+      expect(first.commitment.secret).toMatch(/^0x[0-9a-f]{64}$/)
+      expect(second.commitment.secret).toMatch(/^0x[0-9a-f]{64}$/)
+      expect(first.commitment.secret).not.toBe(second.commitment.secret)
+      expect(randomSpy).toHaveBeenCalledWith(expect.any(Uint8Array))
+      expect(randomSpy.mock.calls.some(([arr]) => (arr as Uint8Array).length === 32)).toBe(true)
+    })
+  })
 })

@@ -58,7 +58,7 @@ export default function SettingsPage() {
   };
 
   const regenerateApiKey = () => {
-    const newKey = 'ak_live_' + Math.random().toString(36).substring(2, 22);
+    const newKey = 'ak_live_' + crypto.randomUUID().replace(/-/g, '');
     setSettings({ ...settings, apiKey: newKey });
   };
 

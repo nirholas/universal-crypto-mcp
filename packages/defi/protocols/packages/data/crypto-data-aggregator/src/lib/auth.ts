@@ -137,7 +137,8 @@ const usersByProviderId = new Map<string, string>(); // provider:id -> userId
 
 function generateId(prefix: string = ''): string {
   const timestamp = Date.now().toString(36);
-  const random = Math.random().toString(36).substring(2, 15);
+  // Session ids double as bearer credentials, so they must come from the CSPRNG.
+  const random = crypto.randomUUID().replace(/-/g, '');
   return prefix ? `${prefix}_${timestamp}${random}` : `${timestamp}${random}`;
 }
 

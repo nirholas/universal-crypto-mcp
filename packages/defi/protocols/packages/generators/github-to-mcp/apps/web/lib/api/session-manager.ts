@@ -235,7 +235,7 @@ class SessionManagerImpl {
     // Simulate connection delay
     await this.delay(50 + Math.random() * 100);
 
-    const sessionId = `session_${Date.now()}_${Math.random().toString(36).substring(2, 9)}`;
+    const sessionId = `session_${Date.now()}_${crypto.randomUUID().replace(/-/g, '')}`;
 
     const capabilities: McpCapabilities = {
       tools: { listChanged: true },

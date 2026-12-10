@@ -19,6 +19,18 @@ const RATE_LIMITS: Record<string, number> = {
 };
 
 /**
+ * Uniform random index in [0, max) from the platform CSPRNG (rejection sampling, no modulo bias).
+ */
+function secureRandomIndex(max: number): number {
+  const limit = 0x100000000 - (0x100000000 % max);
+  const buf = new Uint32Array(1);
+  do {
+    globalThis.crypto.getRandomValues(buf);
+  } while (buf[0] >= limit);
+  return buf[0] % max;
+}
+
+/**
  * Generate a secure random API key
  */
 function generateApiKey(): string {
@@ -27,7 +39,7 @@ function generateApiKey(): string {
   let key = 'cda_';
   
   for (let i = 0; i < keyLength; i++) {
-    key += chars.charAt(Math.floor(Math.random() * chars.length));
+    key += chars.charAt(secureRandomIndex(chars.length));
   }
   
   return key;
@@ -37,7 +49,7 @@ function generateApiKey(): string {
  * Generate a unique key ID
  */
 function generateKeyId(): string {
-  return `key_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+  return `key_${Date.now()}_${globalThis.crypto.randomUUID().replace(/-/g, '').slice(0, 6)}`;
 }
 
 /**
