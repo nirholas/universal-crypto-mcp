@@ -176,7 +176,7 @@ export const LYRA_NETWORKS = {
   },
   // Solana Chains
   "solana-mainnet": {
-    caip2: "solana:mainnet",
+    caip2: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
     name: "Solana Mainnet",
     chainId: "mainnet-beta",
     type: "svm" as const,
@@ -185,7 +185,7 @@ export const LYRA_NETWORKS = {
     gasToken: "SOL",
   },
   "solana-devnet": {
-    caip2: "solana:devnet",
+    caip2: "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
     name: "Solana Devnet",
     chainId: "devnet",
     type: "svm" as const,
