@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{#- Page title: the home page leads with what the product is; other pages use
+    the hook-disambiguated title. -#}
+{% if page and page.is_homepage %}
+  {% set seo_title = page.meta.title or config.site_name %}
+{% elif page %}
+  {% set seo_title = (page.meta.title or page.title) | striptags %}
+{% endif %}
+{% set seo_description = (page.meta.description if page else none) or config.site_description %}
+{% set seo_url = (page.canonical_url if page else none) or config.site_url %}
+{% set seo_image = config.site_url ~ "assets/og-image.png" %}
+{% set seo_image_alt = "Universal Crypto MCP: a Model Context Protocol server with 720 tools for EVM blockchains" %}
+
+{% block htmltitle %}
+  {% if not page %}
+    {{ super() }}
+  {% elif page.is_homepage %}
+    <title>{{ seo_title }}</title>
+  {% else %}
+    <title>{{ seo_title }} - {{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}
+
+{% block extrahead %}
+  {% if page %}
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="{{ seo_title }}">
+  <meta property="og:description" content="{{ seo_description }}">
+  <meta property="og:url" content="{{ seo_url }}">
+  <meta property="og:image" content="{{ seo_image }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ seo_image_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ seo_title }}">
+  <meta name="twitter:description" content="{{ seo_description }}">
+  <meta name="twitter:image" content="{{ seo_image }}">
+  <meta name="twitter:image:alt" content="{{ seo_image_alt }}">
+  {%- set graph = [
+    {
+      "@type": "WebSite",
+      "@id": config.site_url ~ "#website",
+      "url": config.site_url,
+      "name": config.site_name,
+      "description": config.site_description,
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": config.site_url ~ "#software",
+      "name": config.site_name,
+      "url": config.site_url,
+      "description": "Model Context Protocol server with 720 tools for EVM blockchains: swaps, bridges, DeFi lending and staking, market data, GoPlus security checks and x402 payments over stdio, HTTP or SSE.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareRequirements": "Node.js 22.20+ or 24.5+",
+      "downloadUrl": "https://www.npmjs.com/package/@nirholas/universal-crypto-mcp",
+      "installUrl": "https://www.npmjs.com/package/@nirholas/universal-crypto-mcp",
+      "license": "https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE",
+      "sameAs": [
+        "https://github.com/nirholas/universal-crypto-mcp",
+        "https://www.npmjs.com/package/@nirholas/universal-crypto-mcp"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "nich",
+        "url": "https://github.com/nirholas"
+      }
+    },
+    {
+      "@type": "WebPage" if page.is_homepage else "TechArticle",
+      "@id": seo_url ~ "#webpage",
+      "url": seo_url,
+      "name": seo_title,
+      "headline": seo_title,
+      "description": seo_description,
+      "inLanguage": "en",
+      "isPartOf": {"@id": config.site_url ~ "#website"},
+      "about": {"@id": config.site_url ~ "#software"},
+      "author": {
+        "@type": "Person",
+        "name": "nich",
+        "url": "https://github.com/nirholas"
+      }
+    }
+  ] -%}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph} | tojson }}</script>
+  {% endif %}
+{% endblock %}

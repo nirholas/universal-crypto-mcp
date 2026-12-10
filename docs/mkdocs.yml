@@ -1,6 +1,6 @@
 site_name: Universal Crypto MCP
 site_url: https://mcp.giving/
-site_description: Universal MCP server enabling AI agents (Claude, ChatGPT, Cursor) to interact with 15+ EVM blockchains including Ethereum, Arbitrum, Polygon, Base, Optimism, and BNB Chain via natural language
+site_description: Universal Crypto MCP is a Model Context Protocol server with 720 tools that lets AI agents (Claude, ChatGPT, Cursor) swap, bridge, lend, stake and pay across EVM blockchains in natural language.
 site_author: nich
 
 extra:
@@ -17,6 +17,7 @@ edit_uri: edit/main/docs/content/
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -81,6 +82,16 @@ plugins:
             docstring_style: google
 
 docs_dir: content
+
+# The default exclude_docs pattern hides every dotfile. Keep that, but publish
+# /.well-known/ (security.txt) from the docs directory.
+exclude_docs: |
+  .*
+  !/.well-known/
+  /templates/
+
+hooks:
+  - hooks/seo.py
 
 nav:
   - Home: index.md
