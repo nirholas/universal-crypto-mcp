@@ -7,7 +7,7 @@ Universal Crypto MCP is the world's first **AI-native blockchain infrastructure*
 ### 🔗 Universal MCP Server
 A comprehensive Model Context Protocol server that gives AI agents superpowers:
 
-- **380+ blockchain tools** across 20+ networks
+- **720 blockchain tools** across 20+ networks
 - **Natural language blockchain interactions** 
 - **Multi-chain portfolio management**
 - **DeFi protocol integrations** (Uniswap, Aave, Compound, etc.)
@@ -64,7 +64,7 @@ An industry-first **AI agent payment system** that enables:
 │           Universal Crypto MCP Server                      │
 │                                                            │
 │  ┌──────────────────────────────────────────────────────┐ │
-│  │  Core MCP Server (380+ Tools)                        │ │
+│  │  Core MCP Server (720 Tools)                         │ │
 │  │  ├─ Blockchain Tools (transfers, queries, contracts) │ │
 │  │  ├─ DeFi Tools (swap, lend, borrow, stake)          │ │
 │  │  ├─ Analytics Tools (portfolio, market data)         │ │
@@ -206,7 +206,7 @@ await registerService({
 
 | Component | Technology | Purpose |
 |-----------|-----------|---------|
-| **Runtime** | Node.js 18+ | Server execution |
+| **Runtime** | Node.js 22.20+ or 24.5+ | Server execution |
 | **Language** | TypeScript 5.0 | Type safety |
 | **Protocol** | MCP 1.0 | AI agent communication |
 | **Blockchain** | viem, ethers | EVM interactions |

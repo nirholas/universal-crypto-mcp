@@ -1,8 +1,13 @@
+---
+title: "Universal Crypto MCP: MCP server with 720 tools for EVM blockchains"
+description: "Universal Crypto MCP is a Model Context Protocol server with 720 tools that lets Claude, ChatGPT and Cursor swap, bridge, lend, stake, check token security and pay with x402 across EVM blockchains."
+---
+
 # Universal Crypto MCP
 
 <p align="center">
-  <strong>🚀 380+ blockchain tools for AI agents</strong><br>
-  Connect Claude, ChatGPT, and Cursor to 20+ chains
+  <strong>720 blockchain tools for AI agents</strong><br>
+  Connect Claude, ChatGPT, and Cursor to EVM chains and more
 </p>
 
 <p align="center">
@@ -16,7 +21,7 @@
 
 ## What is Universal Crypto MCP?
 
-Universal Crypto MCP is an open-source [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants interact with blockchain networks through natural language.
+Universal Crypto MCP is a [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI assistants 720 tools for EVM blockchains: token swaps, bridges, DeFi lending and staking, market data, security checks and x402 payments, over stdio, HTTP or SSE. It is published on npm as [`@nirholas/universal-crypto-mcp`](https://www.npmjs.com/package/@nirholas/universal-crypto-mcp).
 
 **Instead of:**
 - Switching between 10 block explorers
@@ -94,12 +99,12 @@ Universal Crypto MCP is an open-source [Model Context Protocol](https://modelcon
 
 ## Quick Start
 
-### 1. Clone & Build
+### 1. Run it
+
+Requires Node.js 22.20+ or 24.5+.
 
 ```bash
-git clone https://github.com/nirholas/universal-crypto-mcp.git
-cd universal-crypto-mcp
-npm install && npm run build
+npx -y @nirholas/universal-crypto-mcp
 ```
 
 ### 2. Configure Claude Desktop
@@ -110,10 +115,10 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 {
   "mcpServers": {
     "universal-crypto-mcp": {
-      "command": "node",
-      "args": ["/path/to/universal-crypto-mcp/dist/index.js"],
+      "command": "npx",
+      "args": ["-y", "@nirholas/universal-crypto-mcp@latest"],
       "env": {
-        "ALCHEMY_API_KEY": "your_key"
+        "PRIVATE_KEY": "your_private_key_here (optional, only for transactions)"
       }
     }
   }
@@ -191,11 +196,11 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 
 | Feature | Universal Crypto MCP | Others |
 |---------|---------------------|--------|
-| Chains | **15+** | 3-5 |
-| Tools | **330+** | 20-50 |
+| Chains | **20+** (EVM and multi-chain) | 1-3 |
+| Tools | **720** | 10-50 |
 | DeFi | ✅ Full stack | Limited |
 | Security | ✅ Built-in | ❌ |
-| Open Source | ✅ Apache 2.0 | Varies |
+| Source | ✅ Public on GitHub | Varies |
 
 [:octicons-arrow-right-24: Full Comparison](comparison.md)
 
@@ -211,6 +216,6 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 
 ## License
 
-Apache 2.0 - Free for personal and commercial use.
+Copyright 2026 nirholas. All rights reserved. See the [LICENSE](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE) file.
 
 Built by **[Nich](https://x.com/nichxbt)** • [:material-github: nirholas](https://github.com/nirholas)

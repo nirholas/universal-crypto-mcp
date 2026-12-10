@@ -6,7 +6,7 @@ This guide covers installing Universal Crypto MCP for both end-users and develop
 
 Before installing, ensure you have:
 
-- **Node.js** 18+ (LTS recommended)
+- **Node.js** 22.20+ or 24.5+
 - **pnpm** (recommended) or npm/yarn
 - **Git** (for development)
 

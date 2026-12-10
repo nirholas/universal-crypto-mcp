@@ -4,26 +4,26 @@
 
 ### What is Universal Crypto MCP?
 
-Universal Crypto MCP is an open-source [Model Context Protocol](https://modelcontextprotocol.io) server that connects AI assistants (Claude, ChatGPT, Cursor) to blockchain networks. It provides 330+ tools for DeFi, trading, security analysis, and cross-chain operations.
+Universal Crypto MCP is a [Model Context Protocol](https://modelcontextprotocol.io) server, published on npm as `@nirholas/universal-crypto-mcp`, that connects AI assistants (Claude, ChatGPT, Cursor) to blockchain networks. It exposes 720 tools for swaps, bridges, DeFi lending and staking, market data, GoPlus security checks and x402 payments.
 
 ### Is it free?
 
-Yes! Universal Crypto MCP is open-source under the Apache 2.0 license. You can use, modify, and distribute it freely.
+The npm package is free to download and run, and the source is public on GitHub. The code is not under an open-source license: the [LICENSE](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE) file says all rights reserved, so read it before redistributing or modifying the code. The free data sources it uses (CoinGecko, DefiLlama, GoPlus, GeckoTerminal) have their own rate limits and terms.
 
 ### Which AI assistants are supported?
 
 - **Claude Desktop** - Full support via MCP
-- **ChatGPT** - Via HTTP mode with Actions
+- **ChatGPT** - Via HTTP mode (`--http`) in Developer Mode
 - **Cursor** - Via MCP configuration
 - **Any MCP-compatible client** - Will work out of the box
 
 ### Which blockchains are supported?
 
-15+ chains including:
+20+ chains, EVM and multi-chain:
 - Ethereum, Arbitrum, Base, Polygon, Optimism
 - BNB Chain, opBNB, Avalanche, Fantom
 - zkSync Era, Linea, Scroll, Blast, Mode, Mantle
-- Solana, TON, XRP Ledger (extended support)
+- Solana, TON, XRP Ledger, Bitcoin, Litecoin, THORChain, Cosmos, Near, Sui, Aptos
 
 ---
 
@@ -32,23 +32,22 @@ Yes! Universal Crypto MCP is open-source under the Apache 2.0 license. You can u
 ### How do I install it?
 
 ```bash
-git clone https://github.com/nirholas/universal-crypto-mcp.git
-cd universal-crypto-mcp
-npm install
-npm run build
+npx -y @nirholas/universal-crypto-mcp
 ```
+
+Requires Node.js 22.20+ or 24.5+. To work on the code instead, clone the repository and run `pnpm install` and `pnpm build`.
 
 Then add to your Claude Desktop config. See the [Quick Start Guide](mcp-server/quickstart.md).
 
 ### Do I need API keys?
 
-For basic functionality, you need at least one RPC provider key:
-- **Alchemy** (recommended) - Free tier available
-- **Infura** - Alternative option
+No. CoinGecko, DefiLlama, GoPlus and GeckoTerminal work on their free tiers, and public RPC endpoints are used by default.
 
-Optional keys for enhanced features:
-- **CoinGecko** - Better rate limits for price data
-- **1inch** - Direct DEX aggregator access
+Optional keys raise limits or unlock extra data:
+- **CoinGecko** (`COINGECKO_API_KEY`) - Better rate limits for price data
+- **LunarCrush** (`LUNARCRUSH_API_KEY`) - Social sentiment
+- **CryptoPanic** (`CRYPTOPANIC_API_KEY`) - Crypto news
+- **Rubic** (`RUBIC_API_KEY`) - Best cross-chain swap routes
 
 ### Can I use it without a private key?
 
@@ -62,7 +61,7 @@ Add a private key only when you want to execute transactions.
 
 ### How do I configure for multiple chains?
 
-Just set your RPC provider key (Alchemy/Infura) and all supported chains work automatically. No per-chain configuration needed.
+Every tool accepts a chain name or chain ID, and public RPC endpoints are built in, so no per-chain configuration is needed.
 
 ---
 
@@ -70,21 +69,15 @@ Just set your RPC provider key (Alchemy/Infura) and all supported chains work au
 
 ### Is it safe to use my private key?
 
-The private key is stored locally in your `.env` file and never transmitted. However, best practices:
+The key is read from your environment (`PRIVATE_KEY`) on your machine and is used to sign transactions locally. As with any hot wallet, follow these practices:
 
 1. **Use a dedicated wallet** - Don't use your main wallet
 2. **Fund minimally** - Only keep what you need for transactions
-3. **Use hardware wallet signing** - Coming in future versions
-4. **Review transactions** - The AI shows what it will do before executing
+3. **Review transactions** - Check each action your AI client proposes before you approve it
 
 ### Can the AI drain my wallet?
 
-The server includes safety features:
-- Confirmation prompts for large transactions
-- Slippage limits on swaps
-- Gas price caps
-
-However, you are ultimately responsible for reviewing transactions before approval.
+Write tools (swaps, transfers, approvals) only work when `PRIVATE_KEY` is set. Without it the server is read-only. If you do set one, use a dedicated wallet with a small balance and review every transaction your AI client proposes before approving it. You are responsible for the transactions your key signs.
 
 ### Has the code been audited?
 
@@ -174,11 +167,7 @@ npm run test:coverage # With coverage
 
 ### Can I use this in my own project?
 
-Yes, it's Apache 2.0 licensed. You can:
-- Use it as a dependency
-- Fork and modify it
-- Build commercial products with it
-- Just give attribution
+The package is published on npm as `@nirholas/universal-crypto-mcp`, but the code is licensed all rights reserved (see the [LICENSE](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE) file). Ask the author before building a product on it or redistributing it.
 
 ---
 

@@ -16,7 +16,7 @@ By the end of this tutorial, you'll have an AI assistant that can:
 ## Prerequisites
 
 - [Claude Desktop](https://claude.ai/download) installed
-- Node.js 18+ 
+- Node.js 22.20+ or 24.5+
 - A wallet address (for read operations) or private key (for transactions)
 - 10 minutes of your time
 
@@ -80,7 +80,7 @@ Restart Claude Desktop.
 
 ## Step 4: Start Talking to Your AI Agent
 
-Now Claude has access to 330+ blockchain tools. Try these prompts:
+Now Claude has access to 720 blockchain tools. Try these prompts:
 
 ### Check Your Portfolio
 
@@ -217,4 +217,4 @@ Restart Claude Desktop after editing the config file
 
 Built by [Nich](https://x.com/nichxbt) • [GitHub](https://github.com/nirholas/universal-crypto-mcp)
 
-Licensed under Apache-2.0
+Copyright 2026 nirholas. All rights reserved. See the [LICENSE](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE).

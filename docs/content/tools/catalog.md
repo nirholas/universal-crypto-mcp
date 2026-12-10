@@ -1,6 +1,6 @@
 ---
 title: "Tool Catalog"
-description: "380+ MCP tools for blockchain interactions"
+description: "Catalog of the 720 MCP tools in Universal Crypto MCP, by category: swaps, bridges, DeFi, market data, security and x402 payments"
 category: "reference"
 keywords: ["tools", "mcp", "catalog", "reference"]
 order: 1
@@ -8,7 +8,7 @@ order: 1
 
 # Tool Catalog
 
-Universal Crypto MCP provides 380+ tools for interacting with blockchain networks. This catalog organizes tools by category for easy discovery.
+Universal Crypto MCP provides 720 tools for interacting with blockchain networks. This catalog organizes tools by category for easy discovery.
 
 ## Tool Categories
 

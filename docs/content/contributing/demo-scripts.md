@@ -10,7 +10,7 @@
 
 ```
 [0-5s] HOOK
-Text overlay: "I gave my AI access to 15 blockchains"
+Text overlay: "I gave my AI access to 20+ blockchains"
 Action: Show Claude Desktop opening
 
 [5-15s] DEMO 1: Balance
@@ -76,12 +76,12 @@ how to set it up in under 5 minutes."
 "Is this token safe to buy?"
 [Show security scan]
 
-"330+ tools, all through natural language"
+"720 tools, all through natural language"
 ```
 
 ### Outro (1:45-2:00)
 ```
-"Link to GitHub in the description. It's free and open source.
+"Link to GitHub in the description. It's free to run from npm.
 
 If you found this useful, like and subscribe. 
 Drop a comment with what you'd use this for.
@@ -101,7 +101,7 @@ connect to external tools.
 Think of it like plugins for ChatGPT, but standardized and open.
 
 Universal Crypto MCP is a server that gives your AI access to 
-blockchain networks. 15+ chains, 330+ tools, completely open source."
+blockchain networks. 20+ chains, 720 tools, free to run from npm."
 ```
 
 ### Chapter 2: Setup Walkthrough (1:00-2:30)
@@ -153,10 +153,10 @@ Questions? Drop them in the comments."
 - The solution: natural language blockchain interaction
 
 ### Key Features
-- 330+ tools in one server
-- 15+ chains supported
+- 720 tools in one server
+- 20+ chains supported
 - Works with Claude, ChatGPT, Cursor
-- Open source, Apache 2.0
+- Free to run from npm, source public on GitHub
 
 ### Live Demo Ideas
 - Portfolio scan across all chains
@@ -200,7 +200,7 @@ Questions? Drop them in the comments."
 ### Technical Screenshots
 8. **Config file**: Simple claude_desktop_config.json
 9. **Terminal**: Quick setup commands
-10. **Tool list**: Scrolling list of 330+ tools
+10. **Tool list**: Scrolling list of 720 tools
 
 ---
 
@@ -210,7 +210,7 @@ Questions? Drop them in the comments."
 ```
 [Background: Dark gradient with chain logos]
 [Text: "AI + CRYPTO"]
-[Subtext: "330 Tools"]
+[Subtext: "720 Tools"]
 [Your face: Surprised expression pointing]
 ```
 
@@ -218,7 +218,7 @@ Questions? Drop them in the comments."
 ```
 [Clean design with:]
 - Universal Crypto MCP logo
-- "15+ Chains | 330+ Tools | Open Source"
+- "20+ Chains | 720 Tools | Free on npm"
 - GitHub URL
 ```
 

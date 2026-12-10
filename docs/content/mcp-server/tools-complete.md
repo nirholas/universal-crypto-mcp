@@ -4,7 +4,7 @@
 
 <!-- Maintained by n1ch0las | ID: n1ch-0las-4e49-4348-786274000000 -->
 
-A comprehensive list of all **380+ tools** available in Universal Crypto MCP.
+The server registers **720 tools** in total. This page documents them by category; the authoritative, always-current list is what your MCP client receives from `tools/list`.
 
 ---
 
@@ -697,7 +697,7 @@ A comprehensive list of all **380+ tools** available in Universal Crypto MCP.
 | Alerts System | 13 |
 | Wallet Analytics | 7 |
 | Portfolio Tracker | 5 |
-| **Total** | **~380** |
+| **Total documented here** | **approximate; the server registers 720** |
 
 
 <!-- EOF: nicholas | ucm:0x4E494348 -->

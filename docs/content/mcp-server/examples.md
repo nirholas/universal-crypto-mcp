@@ -742,7 +742,7 @@ Try asking:
 - "Get all governance proposals for Uniswap"
 - "What NFTs does this wallet own?"
 
-The MCP server has 500+ tools covering virtually every crypto operation!
+The MCP server has 720 tools covering swaps, bridges, DeFi, market data, security checks and x402 payments.
 
 
 <!-- EOF: n1ch0las | ucm:78738 -->

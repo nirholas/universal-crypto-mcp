@@ -10,22 +10,22 @@ Copy-paste ready submissions for MCP directories and awesome lists.
 
 **Short Description (100 chars):**
 ```
-330+ blockchain tools for AI agents. DeFi, swaps, bridges, security across 15+ chains.
+720 blockchain tools for AI agents. DeFi, swaps, bridges, security across 20+ chains.
 ```
 
 **Full Description:**
 ```
-Universal Crypto MCP connects AI assistants (Claude, ChatGPT, Cursor) to blockchain networks with 330+ tools for:
+Universal Crypto MCP connects AI assistants (Claude, ChatGPT, Cursor) to blockchain networks with 720 tools for:
 
 • DeFi: Swaps, lending, staking, yield farming
-• Cross-Chain: Bridge quotes and execution across 15+ chains
+• Cross-Chain: Bridge quotes and execution across 20+ chains
 • Security: Honeypot detection, contract analysis, rug pull scanning
 • Market Data: Prices, technical indicators, sentiment
 • On-Chain: Balances, transactions, contract interactions
 
 Supported chains: Ethereum, Arbitrum, Base, Polygon, Optimism, BNB Chain, Avalanche, Fantom, zkSync, Linea, Scroll, Blast, Mode, Mantle, Solana, TON, XRP.
 
-Open source (Apache 2.0) with active development.
+Public source on GitHub, all rights reserved (see LICENSE).
 ```
 
 **Category:** Finance / Crypto / DeFi
@@ -42,7 +42,7 @@ Open source (Apache 2.0) with active development.
 
 **Name:** Universal Crypto MCP
 
-**Tagline:** 330+ blockchain tools for AI agents
+**Tagline:** 720 blockchain tools for AI agents
 
 **Description:**
 ```
@@ -66,7 +66,7 @@ cd universal-crypto-mcp && npm install && npm run build
 
 **Repository:** https://github.com/nirholas/universal-crypto-mcp
 
-**License:** Apache-2.0
+**License:** All rights reserved (see LICENSE)
 
 ---
 
@@ -74,13 +74,13 @@ cd universal-crypto-mcp && npm install && npm run build
 
 **Title:** Universal Crypto MCP
 
-**Summary:** Connect AI to 15+ blockchains with 330+ DeFi, trading, and security tools
+**Summary:** Connect AI to 20+ blockchains with 720 DeFi, trading, and security tools
 
 **Description:**
 ```
 The most comprehensive blockchain MCP server available. Universal Crypto MCP gives AI assistants like Claude and ChatGPT the ability to:
 
-✅ Check balances across 15+ chains
+✅ Check balances across 20+ chains
 ✅ Execute swaps on major DEXs
 ✅ Bridge assets cross-chain
 ✅ Analyze DeFi positions (Aave, Compound, Uniswap)
@@ -89,7 +89,7 @@ The most comprehensive blockchain MCP server available. Universal Crypto MCP giv
 
 Built for production use with safety features, error handling, and comprehensive documentation.
 
-Free and open source under Apache 2.0.
+Free to run from npm. The code is all rights reserved (see LICENSE).
 ```
 
 **Quick Start:**
@@ -112,7 +112,7 @@ For submitting to awesome-mcp lists:
 Adds [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp) to the list.
 
 ### Description
-Production-ready MCP server with 330+ tools for blockchain/DeFi operations across 15+ chains including Ethereum, Arbitrum, Base, Polygon, and Solana.
+Production-ready MCP server with 720 tools for blockchain/DeFi operations across 20+ chains including Ethereum, Arbitrum, Base, Polygon, and Solana.
 
 ### Features
 - DeFi operations (swaps, lending, staking)
@@ -123,14 +123,14 @@ Production-ready MCP server with 330+ tools for blockchain/DeFi operations acros
 ### Quality Checklist
 - [x] Active development
 - [x] Comprehensive documentation
-- [x] Open source (Apache 2.0)
+- [x] Public source on GitHub (all rights reserved)
 - [x] Works with Claude, ChatGPT, Cursor
-- [x] 330+ tools
+- [x] 720 tools
 ```
 
 **List Entry:**
 ```markdown
-- [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp) - 330+ blockchain tools for DeFi, trading, and security across 15+ chains.
+- [Universal Crypto MCP](https://github.com/nirholas/universal-crypto-mcp) - 720 blockchain tools for DeFi, trading, and security across 20+ chains.
 ```
 
 ---
@@ -146,7 +146,7 @@ Production-ready MCP server with 330+ tools for blockchain/DeFi operations acros
 - [ ] Schedule for Tuesday-Thursday, 12:01 AM PST
 
 ### Launch Assets
-- [ ] Tagline (60 chars max): "Give any AI agent access to 15+ blockchains"
+- [ ] Tagline (60 chars max): "Give any AI agent access to 20+ blockchains"
 - [ ] Description (see MARKETING.md)
 - [ ] Thumbnail (1200x630)
 - [ ] Gallery images (5)
@@ -169,7 +169,7 @@ Production-ready MCP server with 330+ tools for blockchain/DeFi operations acros
 
 ## Hacker News Submission
 
-**Title:** Show HN: Universal Crypto MCP – 330+ blockchain tools for AI agents
+**Title:** Show HN: Universal Crypto MCP - 720 blockchain tools for AI agents
 
 **URL:** https://github.com/nirholas/universal-crypto-mcp
 
@@ -177,15 +177,15 @@ Production-ready MCP server with 330+ tools for blockchain/DeFi operations acros
 ```
 I built an MCP server that connects AI assistants like Claude to blockchain networks.
 
-Problem: Managing crypto across 15+ chains is tedious. Different explorers, different dApps, constant context switching.
+Problem: Managing crypto across 20+ chains is tedious. Different explorers, different dApps, constant context switching.
 
 Solution: Natural language blockchain interaction. Ask Claude "What's my portfolio across all chains?" or "Swap 1 ETH to USDC on Arbitrum" and it just works.
 
 Features:
-- 330+ tools for DeFi, trading, security
-- 15+ chains: Ethereum, Arbitrum, Base, Polygon, Solana, etc.
+- 720 tools for DeFi, trading, security
+- 20+ chains: Ethereum, Arbitrum, Base, Polygon, Solana, etc.
 - Security scanning for tokens/contracts
-- Open source (Apache 2.0)
+- Public source on GitHub (all rights reserved)
 
 Tech stack: TypeScript, MCP SDK, viem
 
@@ -199,19 +199,19 @@ Would love feedback on the architecture or feature ideas.
 Different titles to test/use:
 
 **r/LocalLLaMA:**
-- "I built an MCP server that gives LLMs access to 15 blockchains (330+ tools)"
+- "I built an MCP server that gives LLMs access to 20+ blockchains (720 tools)"
 - "Claude can now check crypto balances, execute swaps, and scan for scams"
 
 **r/ethereum:**
-- "Open source: AI agent tools for Ethereum & L2s (free, Apache 2.0)"
+- "AI agent tools for Ethereum & L2s (free to run from npm)"
 - "Let Claude manage your Ethereum DeFi positions [MCP server]"
 
 **r/defi:**
 - "Built an AI assistant for DeFi: lending, swaps, bridges via natural language"
-- "Check your Aave health factor by asking Claude [open source]"
+- "Check your Aave health factor by asking Claude [public repo]"
 
 **r/ChatGPT:**
-- "I connected ChatGPT to 15 blockchains. Here's what happened."
+- "I connected ChatGPT to 20+ blockchains. Here's what happened."
 - "ChatGPT can now check crypto balances and execute trades [how-to]"
 
 ---
@@ -222,7 +222,7 @@ For different contexts:
 
 **Technical:**
 ```
-MCP server with 330+ tools for multi-chain blockchain operations including DeFi, trading, and security analysis.
+MCP server with 720 tools for multi-chain blockchain operations including DeFi, trading, and security analysis.
 ```
 
 **Non-technical:**
@@ -232,10 +232,10 @@ Talk to your AI assistant about crypto - check balances, make trades, scan for s
 
 **Tweet-length:**
 ```
-330+ blockchain tools for Claude/ChatGPT. Swaps, bridges, DeFi, security scanning across 15+ chains. Open source.
+720 blockchain tools for Claude/ChatGPT. Swaps, bridges, DeFi, security scanning across 20+ chains. Free to run from npm.
 ```
 
 **Elevator pitch:**
 ```
-Universal Crypto MCP lets AI assistants like Claude interact with blockchains. Instead of switching between 10 different apps, you just tell the AI what you want and it handles the rest. 330+ tools, 15+ chains, completely free and open source.
+Universal Crypto MCP lets AI assistants like Claude interact with blockchains. Instead of switching between 10 different apps, you just tell the AI what you want and it handles the rest. 720 tools, 20+ chains, free to run from npm.
 ```

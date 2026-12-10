@@ -16,7 +16,7 @@ This is a comprehensive guide to Universal Crypto MCP, the first AI-native block
 
 ### MCP Server
 - **[Server Overview](mcp-server/index.md)** - Understanding the MCP server
-- **[API Reference](mcp-server/api-reference.md)** - Complete tool documentation (380+ tools)
+- **[API Reference](mcp-server/api-reference.md)** - Complete tool documentation (720 tools)
 - **[Tools Guide](mcp-server/tools.md)** - How to use blockchain tools
 - **[Architecture](mcp-server/architecture.md)** - System design and components
 - **[ChatGPT Setup](mcp-server/chatgpt-setup.md)** - Configure for ChatGPT
@@ -123,7 +123,7 @@ sequenceDiagram
     participant BC as Blockchain
 
     AI->>MCP: List available tools
-    MCP-->>AI: Returns 380+ blockchain tools
+    MCP-->>AI: Returns 720 blockchain tools
     AI->>MCP: Call tool: get_balance(address, chain)
     MCP->>BC: Query blockchain
     BC-->>MCP: Return balance data
@@ -403,7 +403,7 @@ const weather = await service.call('get_forecast', {
 
 ## 📄 License
 
-Universal Crypto MCP is open source under the [Apache 2.0 License](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE).
+Copyright 2026 nirholas. All rights reserved. See the [LICENSE](https://github.com/nirholas/universal-crypto-mcp/blob/main/LICENSE) file.
 
 ---
 
