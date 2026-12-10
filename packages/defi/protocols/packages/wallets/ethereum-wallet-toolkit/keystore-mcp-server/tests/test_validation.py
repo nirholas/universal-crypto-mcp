@@ -1,3 +1,4 @@
+# pq-allow-file: Web3 Secret Storage v3 (Ethereum keystore) fixes the cipher to aes-128-ctr; any other cipher breaks import into geth, MetaMask and every v3 wallet.
 """
 Tests for keystore validation functionality.
 """

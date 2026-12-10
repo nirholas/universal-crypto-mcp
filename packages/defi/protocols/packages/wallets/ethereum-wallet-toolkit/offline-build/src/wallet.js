@@ -258,7 +258,7 @@ export async function encryptKeystore(privateKey, password) {
         crypto: {
             ciphertext: cryptoBytesToHex(ciphertext),
             cipherparams: { iv: cryptoBytesToHex(iv) },
-            cipher: 'aes-128-ctr',
+            cipher: 'aes-128-ctr', // pq-allow: Web3 Secret Storage v3 (Ethereum keystore) fixes the cipher to aes-128-ctr; any other cipher breaks import into geth, MetaMask and every v3 wallet
             kdf: 'scrypt',
             kdfparams: {
                 dklen: 32,

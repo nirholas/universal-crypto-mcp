@@ -139,7 +139,7 @@ def register_batch_tools(server: Server) -> None:
                     "crypto": {
                         "ciphertext": ciphertext.hex(),
                         "cipherparams": {"iv": iv.hex()},
-                        "cipher": "aes-128-ctr",
+                        "cipher": "aes-128-ctr",  # pq-allow: Web3 Secret Storage v3 (Ethereum keystore) fixes the cipher to aes-128-ctr; any other cipher breaks import into geth, MetaMask and every v3 wallet
                         "kdf": kdf,
                         "kdfparams": kdfparams,
                         "mac": mac.hex()
