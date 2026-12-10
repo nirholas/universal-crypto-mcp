@@ -189,7 +189,7 @@ def validate_keystore_structure(keystore: dict, strict: bool = False) -> dict:
         # Cipher
         checks["has_cipher"] = "cipher" in crypto
         if checks["has_cipher"]:
-            checks["cipher_supported"] = crypto["cipher"].lower() == "aes-128-ctr"
+            checks["cipher_supported"] = crypto["cipher"].lower() == "aes-128-ctr"  # pq-allow: Web3 Secret Storage v3 (Ethereum keystore) fixes the cipher to aes-128-ctr; any other cipher breaks import into geth, MetaMask and every v3 wallet
             if not checks["cipher_supported"]:
                 errors.append(f"Unsupported cipher: {crypto['cipher']}")
         else:

@@ -255,14 +255,21 @@ export class AWSCloudHSMAdapter implements IHSMAdapter {
 
 /**
  * Azure Key Vault Adapter
- * Integrates with Azure Key Vault for secure key management
- * Requires Azure SDK (@azure/keyvault-keys, @azure/identity)
+ * Integrates with Azure Key Vault Managed HSM for secure key management.
+ * Wallet material is sealed with an AES-256-GCM key (oct-HSM) that never leaves
+ * the HSM. A symmetric 256-bit key keeps its security against quantum attacks,
+ * unlike RSA key transport, which a future quantum computer could unwrap.
+ * Requires Azure SDK (@azure/keyvault-keys, @azure/identity) and a Managed HSM
+ * (oct-HSM keys are not available in standard or premium vaults).
  */
+const AZURE_GCM_IV_BYTES = 12;
+const AZURE_GCM_TAG_BYTES = 16;
+
 export class AzureKeyVaultAdapter implements IHSMAdapter {
   private readonly config: HSMConfig;
   private initialized = false;
-  private cryptographyClient: any | null = null;
   private keyClient: any | null = null;
+  private credential: any | null = null;
   private keyMap = new Map<string, string>(); // Maps keyId to Azure Key name
 
   constructor(config: HSMConfig) {
@@ -292,10 +299,14 @@ export class AzureKeyVaultAdapter implements IHSMAdapter {
         }),
       ]);
 
-      const vaultUrl = this.config.endpoint || `https://${this.config.vaultName}.vault.azure.net`;
-      const credential = new DefaultAzureCredential();
-      
-      this.keyClient = new KeyClient(vaultUrl, credential);
+      if (!this.config.endpoint) {
+        throw new WalletManagerError(
+          'HSM_UNAVAILABLE' as WalletErrorCode,
+          'Azure Managed HSM endpoint not configured (e.g. https://<name>.managedhsm.azure.net)'
+        );
+      }
+      this.credential = new DefaultAzureCredential();
+      this.keyClient = new KeyClient(this.config.endpoint, this.credential);
       this.initialized = true;
     } catch (error) {
       throw new WalletManagerError(
@@ -319,15 +330,26 @@ export class AzureKeyVaultAdapter implements IHSMAdapter {
       
       // Get the key
       const key = await this.keyClient.getKey(keyName);
-      const cryptoClient = new CryptographyClient(key, this.keyClient.vaultUrl.credential);
-      
-      // Encrypt the data using RSA-OAEP
+      const cryptoClient = new CryptographyClient(key, this.credential);
+
+      // AES-256-GCM inside the HSM; the HSM picks the IV
       const result = await cryptoClient.encrypt({
-        algorithm: 'RSA-OAEP',
+        algorithm: 'A256GCM',
         plaintext: data,
       });
 
-      return new Uint8Array(result.result);
+      const iv = new Uint8Array(result.iv);
+      const tag = new Uint8Array(result.authenticationTag);
+      if (iv.length !== AZURE_GCM_IV_BYTES || tag.length !== AZURE_GCM_TAG_BYTES) {
+        throw new Error('unexpected AES-GCM IV or tag length from the HSM');
+      }
+
+      // Envelope: iv || tag || ciphertext
+      const out = new Uint8Array(iv.length + tag.length + result.result.length);
+      out.set(iv, 0);
+      out.set(tag, iv.length);
+      out.set(new Uint8Array(result.result), iv.length + tag.length);
+      return out;
     } catch (error) {
       throw new WalletManagerError(
         'HSM_ERROR' as WalletErrorCode,
@@ -350,12 +372,20 @@ export class AzureKeyVaultAdapter implements IHSMAdapter {
       
       // Get the key
       const key = await this.keyClient.getKey(keyName);
-      const cryptoClient = new CryptographyClient(key, this.keyClient.vaultUrl.credential);
-      
-      // Decrypt the data using RSA-OAEP
+      const cryptoClient = new CryptographyClient(key, this.credential);
+
+      if (data.length <= AZURE_GCM_IV_BYTES + AZURE_GCM_TAG_BYTES) {
+        throw new Error('ciphertext is shorter than the AES-GCM envelope');
+      }
+      const iv = data.subarray(0, AZURE_GCM_IV_BYTES);
+      const authenticationTag = data.subarray(AZURE_GCM_IV_BYTES, AZURE_GCM_IV_BYTES + AZURE_GCM_TAG_BYTES);
+      const ciphertext = data.subarray(AZURE_GCM_IV_BYTES + AZURE_GCM_TAG_BYTES);
+
       const result = await cryptoClient.decrypt({
-        algorithm: 'RSA-OAEP',
-        ciphertext: data,
+        algorithm: 'A256GCM',
+        ciphertext,
+        iv,
+        authenticationTag,
       });
 
       return new Uint8Array(result.result);
@@ -376,9 +406,10 @@ export class AzureKeyVaultAdapter implements IHSMAdapter {
     }
 
     try {
-      // Create an RSA key in Azure Key Vault
-      const result = await this.keyClient.createRsaKey(keyId, {
-        keySize: 2048,
+      // Create an HSM-backed AES-256 key (oct-HSM) in the Managed HSM
+      const result = await this.keyClient.createOctKey(keyId, {
+        keySize: 256,
+        hsm: true,
         keyOps: ['encrypt', 'decrypt'],
         tags: {
           purpose: 'WalletEncryption',
