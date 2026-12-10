@@ -4,7 +4,7 @@
 # ============================================================================
 
 # Stage 1: Build dependencies
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
@@ -20,7 +20,7 @@ COPY . .
 # ============================================================================
 
 # Stage 2: Production image
-FROM node:20-alpine AS production
+FROM node:24-alpine AS production
 
 # Add labels
 LABEL org.opencontainers.image.title="OpenBare Server"

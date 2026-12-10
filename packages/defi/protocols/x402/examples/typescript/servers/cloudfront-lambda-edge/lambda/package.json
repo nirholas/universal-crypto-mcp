@@ -5,7 +5,7 @@
   "description": "Universal Crypto MCP - Lambda@Edge handler for x402 payment verification",
   "main": "dist/index.js",
   "engines": {
-    "node": ">=20.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/index.js --external:@aws-sdk/*",

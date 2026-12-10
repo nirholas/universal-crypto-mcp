@@ -71,7 +71,7 @@
     "@boosty/mcp-solana-core": "workspace:@nirholas/crypto-automation-volume-packages-solana-core@*"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "keywords": [
     "solana",

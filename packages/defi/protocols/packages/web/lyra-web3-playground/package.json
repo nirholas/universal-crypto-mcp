@@ -104,7 +104,7 @@
     "education"
   ],
   "engines": {
-    "node": "20.x"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "overrides": {
     "diff": "^8.0.3",
