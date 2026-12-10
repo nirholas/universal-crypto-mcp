@@ -234,7 +234,7 @@ Detect chain type from a CAIP-2 identifier
 
 ```ts
 detectChainType("eip155:8453")  // "evm"
-detectChainType("solana:mainnet")  // "svm"
+detectChainType("solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp")  // "svm"
 ```
 
 ***

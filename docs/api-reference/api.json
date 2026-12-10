@@ -90101,9 +90101,9 @@
 															],
 															"type": {
 																"type": "literal",
-																"value": "solana:mainnet"
+																"value": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
 															},
-															"defaultValue": "\"solana:mainnet\""
+															"defaultValue": "\"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp\""
 														},
 														{
 															"id": 4859,
@@ -90281,9 +90281,9 @@
 															],
 															"type": {
 																"type": "literal",
-																"value": "solana:devnet"
+																"value": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
 															},
-															"defaultValue": "\"solana:devnet\""
+															"defaultValue": "\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\""
 														},
 														{
 															"id": 4867,
@@ -95735,9 +95735,9 @@
 													],
 													"type": {
 														"type": "literal",
-														"value": "solana:devnet"
+														"value": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
 													},
-													"defaultValue": "\"solana:devnet\""
+													"defaultValue": "\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\""
 												},
 												{
 													"id": 5149,
@@ -95933,9 +95933,9 @@
 													],
 													"type": {
 														"type": "literal",
-														"value": "solana:mainnet"
+														"value": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
 													},
-													"defaultValue": "\"solana:mainnet\""
+													"defaultValue": "\"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp\""
 												},
 												{
 													"id": 5140,
@@ -97729,11 +97729,11 @@
 								},
 								{
 									"type": "literal",
-									"value": "solana:mainnet"
+									"value": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
 								},
 								{
 									"type": "literal",
-									"value": "solana:devnet"
+									"value": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
 								}
 							]
 						}
@@ -509397,7 +509397,7 @@
 										"content": [
 											{
 												"kind": "code",
-												"text": "```ts\ndetectChainType(\"eip155:8453\")  // \"evm\"\ndetectChainType(\"solana:mainnet\")  // \"svm\"\n```"
+												"text": "```ts\ndetectChainType(\"eip155:8453\")  // \"evm\"\ndetectChainType(\"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp\")  // \"svm\"\n```"
 											}
 										]
 									}

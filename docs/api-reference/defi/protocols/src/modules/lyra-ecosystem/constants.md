@@ -225,7 +225,7 @@ const LYRA_NETWORKS: {
      usdc: "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359";
   };
   solana-devnet: {
-     caip2: "solana:devnet";
+     caip2: "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1";
      chainId: "devnet";
      gasToken: "SOL";
      name: "Solana Devnet";
@@ -234,7 +234,7 @@ const LYRA_NETWORKS: {
      usdc: "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU";
   };
   solana-mainnet: {
-     caip2: "solana:mainnet";
+     caip2: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp";
      chainId: "mainnet-beta";
      gasToken: "SOL";
      name: "Solana Mainnet";
@@ -328,16 +328,16 @@ https://github.com/ChainAgnostic/CAIPs/blob/master/CAIPs/caip-2.md
 | `polygon.testnet` | `false` | `false` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:164](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L164) |
 | `polygon.type` | `"evm"` | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:163](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L163) |
 | `polygon.usdc` | `"0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"` | `"0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:165](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L165) |
-| <a id="solana-devnet"></a> `solana-devnet` | \{ `caip2`: `"solana:devnet"`; `chainId`: `"devnet"`; `gasToken`: `"SOL"`; `name`: `"Solana Devnet"`; `testnet`: `true`; `type`: `"svm"`; `usdc`: `"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"`; \} | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:187](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L187) |
-| `solana-devnet.caip2` | `"solana:devnet"` | `"solana:devnet"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:188](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L188) |
+| <a id="solana-devnet"></a> `solana-devnet` | \{ `caip2`: `"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"`; `chainId`: `"devnet"`; `gasToken`: `"SOL"`; `name`: `"Solana Devnet"`; `testnet`: `true`; `type`: `"svm"`; `usdc`: `"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"`; \} | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:187](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L187) |
+| `solana-devnet.caip2` | `"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"` | `"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:188](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L188) |
 | `solana-devnet.chainId` | `"devnet"` | `"devnet"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:190](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L190) |
 | `solana-devnet.gasToken` | `"SOL"` | `"SOL"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:194](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L194) |
 | `solana-devnet.name` | `"Solana Devnet"` | `"Solana Devnet"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:189](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L189) |
 | `solana-devnet.testnet` | `true` | `true` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:192](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L192) |
 | `solana-devnet.type` | `"svm"` | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:191](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L191) |
 | `solana-devnet.usdc` | `"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"` | `"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:193](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L193) |
-| <a id="solana-mainnet"></a> `solana-mainnet` | \{ `caip2`: `"solana:mainnet"`; `chainId`: `"mainnet-beta"`; `gasToken`: `"SOL"`; `name`: `"Solana Mainnet"`; `testnet`: `false`; `type`: `"svm"`; `usdc`: `"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"`; \} | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:178](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L178) |
-| `solana-mainnet.caip2` | `"solana:mainnet"` | `"solana:mainnet"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:179](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L179) |
+| <a id="solana-mainnet"></a> `solana-mainnet` | \{ `caip2`: `"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"`; `chainId`: `"mainnet-beta"`; `gasToken`: `"SOL"`; `name`: `"Solana Mainnet"`; `testnet`: `false`; `type`: `"svm"`; `usdc`: `"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"`; \} | - | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:178](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L178) |
+| `solana-mainnet.caip2` | `"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"` | `"solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:179](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L179) |
 | `solana-mainnet.chainId` | `"mainnet-beta"` | `"mainnet-beta"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:181](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L181) |
 | `solana-mainnet.gasToken` | `"SOL"` | `"SOL"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:185](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L185) |
 | `solana-mainnet.name` | `"Solana Mainnet"` | `"Solana Mainnet"` | [defi/protocols/src/modules/lyra-ecosystem/constants.ts:180](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L180) |
@@ -588,8 +588,8 @@ const LYRA_SUPPORTED_NETWORKS: (
   | "eip155:56"
   | "eip155:421614"
   | "eip155:97"
-  | "solana:mainnet"
-  | "solana:devnet")[];
+  | "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+  | "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1")[];
 ```
 
 Defined in: [defi/protocols/src/modules/lyra-ecosystem/constants.ts:202](https://github.com/nirholas/universal-crypto-mcp/blob/2b24f56f5c1847dd14a50a618b98164e511a842f/packages/defi/protocols/src/modules/lyra-ecosystem/constants.ts#L202)
