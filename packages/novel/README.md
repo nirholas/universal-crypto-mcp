@@ -41,10 +41,10 @@ Compliant privacy with selective disclosure - prove your funds are clean while m
 Post-quantum cryptographic primitives to future-proof blockchain before quantum computers arrive.
 
 **Novel Concepts:**
-- Hybrid signatures (classical + post-quantum)
-- Lattice-based and hash-based schemes
-- Key rotation with forward secrecy
-- Signature aggregation for multi-sig
+- Hybrid verification: a secp256k1 account signature AND an ML-DSA-65 signature from the key registered for that account must both verify
+- Real schemes via @noble/post-quantum: ML-DSA-65 (FIPS 204), SLH-DSA-SHAKE-128s (FIPS 205), Falcon-512 (pre-standard)
+- Key rotation with fresh CSPRNG keys and a generation counter
+- Threshold approval: N-of-M independently verified post-quantum signatures (post-quantum signatures do not aggregate)
 
 ## Usage
 

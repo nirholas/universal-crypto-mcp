@@ -1,7 +1,7 @@
 {
   "name": "@universal-crypto/quantum-resistant",
-  "version": "0.1.0",
-  "description": "Post-quantum cryptographic primitives for blockchain",
+  "version": "0.2.0",
+  "description": "Post-quantum signatures (ML-DSA-65, SLH-DSA, Falcon-512) and hybrid secp256k1 verification for blockchain accounts",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -12,6 +12,7 @@
   "keywords": ["quantum", "post-quantum", "lattice", "hash-based", "signatures"],
   "license": "MIT",
   "dependencies": {
+    "@noble/post-quantum": "^0.8.0",
     "viem": "^2.21.54"
   }
 }
