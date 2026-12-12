@@ -4,7 +4,7 @@
 # =============================================================================
 # Stage 1: Builder
 # =============================================================================
-FROM python:3.11-slim as builder
+FROM python:3.13-slim as builder
 
 WORKDIR /app
 
@@ -29,7 +29,7 @@ COPY cli.py ./
 # =============================================================================
 # Stage 2: Production
 # =============================================================================
-FROM python:3.11-slim as production
+FROM python:3.13-slim as production
 
 LABEL maintainer="Lyra Intel Team"
 LABEL description="Intelligence Infrastructure Engine for codebase analysis"
@@ -77,7 +77,7 @@ CMD ["serve", "--port", "8000", "--host", "0.0.0.0"]
 # =============================================================================
 # Stage 3: Development
 # =============================================================================
-FROM python:3.11-slim as development
+FROM python:3.13-slim as development
 
 WORKDIR /app
 

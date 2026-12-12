@@ -1,7 +1,7 @@
 # Dockerfile for MkDocs documentation site
 # Deploy to Railway or any container platform
 # IMPORTANT: Must be built with repo root as context (not /docs)
-FROM python:3.11-slim AS builder
+FROM python:3.13-slim AS builder
 
 WORKDIR /build
 
