@@ -1,5 +1,5 @@
 # Build stage
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 
 WORKDIR /app
 
@@ -26,7 +26,7 @@ COPY packages/ ./packages/
 RUN pnpm build
 
 # Production base
-FROM node:24-alpine AS production-base
+FROM node:26-alpine AS production-base
 
 WORKDIR /app
 
