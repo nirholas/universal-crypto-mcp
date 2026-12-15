@@ -202,3 +202,9 @@ nav:
     - Testing: contributing/testing.md
   
   - Changelog: changelog.md
+
+# MkDocs skips dot-paths by default; keep that, but publish /.well-known/gpc.json (Global Privacy Control).
+exclude_docs: |
+  .*
+  !.well-known/
+  /templates/

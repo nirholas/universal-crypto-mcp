@@ -1,0 +1,16 @@
+{#-
+  Material's analytics partial, plus Global Privacy Control
+  (Cal. Civ. Code §1798.135/.136, 11 CCR §7025): analytics never load when
+  navigator.globalPrivacyControl is true.
+-#}
+{% if config.extra.analytics %}
+  {% set provider = config.extra.analytics.provider %}
+{% endif %}
+{% if provider %}
+  {% include "partials/integrations/analytics/" ~ provider ~ ".html" %}
+  {% if config.extra.consent %}
+    <script>if("undefined"!=typeof __md_analytics&&navigator.globalPrivacyControl!==true){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  {% else %}
+    <script>"undefined"!=typeof __md_analytics&&navigator.globalPrivacyControl!==true&&__md_analytics()</script>
+  {% endif %}
+{% endif %}

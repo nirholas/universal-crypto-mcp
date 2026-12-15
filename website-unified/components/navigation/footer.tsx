@@ -3,6 +3,7 @@
 import React from 'react'
 import Link from 'next/link'
 import { Github, Twitter, Mail } from 'lucide-react'
+import { GpcStatus } from '@/components/GpcStatus'
 
 const footerLinks = {
   product: {
@@ -86,6 +87,7 @@ export function Footer() {
                 <div className="text-sm text-gray-600">
                   © {new Date().getFullYear()} All rights reserved.
                 </div>
+                <GpcStatus className="text-xs text-gray-500" />
               </div>
             </div>
 
