@@ -7,6 +7,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     # Light mode
     - media: '(prefers-color-scheme: light)'
@@ -129,3 +130,9 @@ nav:
       - Changelog: reference/changelog.md
 
 copyright: Copyright &copy; 2024-2026 Crypto Data Aggregator
+
+# MkDocs skips dot-paths by default; keep that, but publish /.well-known/gpc.json (Global Privacy Control).
+exclude_docs: |
+  .*
+  !.well-known/
+  /templates/

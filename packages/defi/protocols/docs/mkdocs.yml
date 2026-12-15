@@ -20,6 +20,7 @@ edit_uri: edit/main/docs/content/
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -131,3 +132,8 @@ nav:
     - Demo Scripts: contributing/demo-scripts.md
     - Directory Submissions: contributing/directory-submissions.md
 
+# MkDocs skips dot-paths by default; keep that, but publish /.well-known/gpc.json (Global Privacy Control).
+exclude_docs: |
+  .*
+  !.well-known/
+  /templates/

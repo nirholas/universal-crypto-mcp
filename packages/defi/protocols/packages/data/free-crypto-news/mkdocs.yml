@@ -7,6 +7,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   palette:
     # Dark mode (default)
@@ -199,3 +200,9 @@ nav:
     - Security: SECURITY.md
     - Agent Prompts: AGENT-PROMPTS.md
     - Agent Prompts: AGENT-PROMPTS.md
+
+# MkDocs skips dot-paths by default; keep that, but publish /.well-known/gpc.json (Global Privacy Control).
+exclude_docs: |
+  .*
+  !.well-known/
+  /templates/

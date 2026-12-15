@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, JetBrains_Mono } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/react'
-import { SpeedInsights } from '@vercel/speed-insights/next'
+import { GpcAnalytics } from '@/components/GpcAnalytics'
 import './globals.css'
 import { cn } from '@/lib/utils/cn'
 import { Navbar } from '@/components/navigation/navbar'
@@ -101,8 +100,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
-        <Analytics />
-        <SpeedInsights />
+        <GpcAnalytics />
       </body>
     </html>
   )

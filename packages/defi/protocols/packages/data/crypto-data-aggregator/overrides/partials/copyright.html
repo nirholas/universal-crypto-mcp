@@ -1,0 +1,19 @@
+{#-
+  Material's copyright partial, plus a line shown when a Global Privacy Control
+  signal was processed (11 CCR §7025(c)(6)).
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+  <div id="gpc-status" hidden>Opt-out preference signal honored</div>
+  <script>navigator.globalPrivacyControl===true&&(document.getElementById("gpc-status").hidden=!1)</script>
+</div>
