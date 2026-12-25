@@ -16,7 +16,7 @@
     "@x402/core": "workspace:@nirholas/x402-core@*",
     "@x402/evm": "workspace:@nirholas/x402-evm@*",
     "@x402/svm": "workspace:@nirholas/x402-svm@*",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.7",
     "viem": "^2.21.26"
   },
