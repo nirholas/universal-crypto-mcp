@@ -251,10 +251,6 @@ export const mainNavigation: NavSection[] = [
             href: '/docs/packages/automation',
           },
           {
-            title: 'Social Media',
-            href: '/docs/packages/automation/social',
-          },
-          {
             title: 'Volume Bot',
             href: '/docs/packages/automation/volume-bot',
           },

@@ -17,7 +17,6 @@ To qualify, apps must:
 | # | Repo | Stars | Tags | Status |
 |---|------|-------|------|--------|
 | 1 | **agenti** | 20 | coding, productivity | ✅ Ready |
-| 2 | **XActions** | 58 | productivity | ✅ Ready |
 | 3 | **free-crypto-news** | 20 | research, productivity | ✅ Ready |
 | 4 | **universal-crypto-mcp** | 10 | coding, productivity | ✅ Ready |
 | 5 | **UCAI** | 13 | coding | ✅ Ready |
@@ -55,7 +54,7 @@ gh repo fork OpenRouterTeam/awesome-openrouter --clone
 cd awesome-openrouter
 
 # Create all app folders
-for app in agenti xactions free-crypto-news universal-crypto-mcp ucai defi-agents lyra-registry mcp-notify lyra-intel ai-agents-library plugin-delivery sperax-crypto-mcp lyra-tool-discovery github-to-mcp lyra-web3-playground crypto-data-aggregator binance-mcp binance-us-mcp extract-llms-docs bnbchain-mcp; do
+for app in agenti free-crypto-news universal-crypto-mcp ucai defi-agents lyra-registry mcp-notify lyra-intel ai-agents-library plugin-delivery sperax-crypto-mcp lyra-tool-discovery github-to-mcp lyra-web3-playground crypto-data-aggregator binance-mcp binance-us-mcp extract-llms-docs bnbchain-mcp; do
   mkdir -p "apps/$app"
 done
 

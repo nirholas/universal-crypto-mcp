@@ -294,7 +294,6 @@ The codebase lacks:
 ```
 packages/automation/
 ├── mcp-monitor/     # Empty - monitoring tools
-├── social/          # Twitter/X automation (XActions)
 ├── social-python/   # Python-based social tools
 ├── sweep/           # Dust sweeper (multi-chain)
 ├── volume/          # Boosty volume generation platform

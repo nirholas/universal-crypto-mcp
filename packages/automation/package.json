@@ -2,9 +2,8 @@
   "name": "@nirholas/crypto-automation",
   "version": "1.0.0",
   "private": true,
-  "description": "Automation bots - social media, dust sweeping, volume boosting",
+  "description": "Automation bots - dust sweeping, volume boosting",
   "workspaces": [
-    "social",
     "sweep",
     "volume"
   ],
@@ -24,9 +23,7 @@
     "mcp",
     "crypto",
     "automation",
-    "bots",
-    "twitter",
-    "social"
+    "bots"
   ],
   "author": {
     "name": "nich",
