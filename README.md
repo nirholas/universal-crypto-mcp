@@ -215,6 +215,7 @@ See [CONTRIBUTORS.md](CONTRIBUTORS.md) for detailed attribution and our modifica
 - **Near Protocol** - NEAR native + contracts
 - **Sui** - SUI with Move support
 - **Aptos** - APT with Move support
+- **Nano** - XNO balances, history, blocks, address checks and `nano:` payment requests (read-only, `NANO_RPC_URL`)
 - Bitcoin, Litecoin, Solana, TON, XRP, THORChain
 
 ## Features

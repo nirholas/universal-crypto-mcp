@@ -57,6 +57,7 @@ import { registerThorchain } from "@/vendors/thorchain/index.js"
 // Import new chain vendors (Cosmos, Near, Sui, Aptos)
 import { registerCosmos } from "@/vendors/cosmos/index.js"
 import { registerNear } from "@/vendors/near/index.js"
+import { registerNano } from "@/vendors/nano/index.js"
 import { registerSui } from "@/vendors/sui/index.js"
 import { registerAptos } from "@/vendors/aptos/index.js"
 
@@ -140,6 +141,7 @@ export function registerEVM(server: McpServer) {
   // New chain modules
   registerCosmos(server)
   registerNear(server)
+  registerNano(server)
   registerSui(server)
   registerAptos(server)
 
