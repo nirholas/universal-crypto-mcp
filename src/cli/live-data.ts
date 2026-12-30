@@ -33,6 +33,7 @@ const SYMBOL_TO_ID: Record<string, string> = {
   UNI: "uniswap",
   ATOM: "cosmos",
   LTC: "litecoin",
+  XNO: "nano",
   ARB: "arbitrum",
   OP: "optimism",
   APT: "aptos",
