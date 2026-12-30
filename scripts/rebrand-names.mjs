@@ -41,8 +41,6 @@ const NAME_MAPPINGS = {
   'extract-llms-docs': '@nirholas/crypto-doc-extractor',
   'sweep-dust-sweeper': '@nirholas/crypto-dust-sweeper',
   'boosty-volume-bot': '@nirholas/crypto-volume-bot',
-  'xactions-mcp': '@nirholas/crypto-xactions',
-  'xactions-premium': '@nirholas/crypto-xactions-premium',
   'solana-wallet-toolkit': '@nirholas/crypto-solana-wallet',
   'ethereum-wallet-toolkit': '@nirholas/crypto-evm-wallet',
   'binance-mcp-server': '@nirholas/crypto-binance',

@@ -32,13 +32,10 @@ Add pricing metadata to tool registry.
 ### 5. [free-crypto-news](./free-crypto-news.md) (20⭐)
 Add premium tiers to news API.
 
-### 6. [XActions](./xactions.md) (58⭐)
-Premium Twitter automation features.
-
-### 7. [lstm-bitcoin-prediction](./lstm-prediction.md) (11⭐)
+### 6. [lstm-bitcoin-prediction](./lstm-prediction.md) (11⭐)
 Monetize ML predictions.
 
-### 8. [UCAI](./ucai.md) (12⭐)
+### 7. [UCAI](./ucai.md) (12⭐)
 Smart contract AI payments.
 
 ## Universal Integration Pattern

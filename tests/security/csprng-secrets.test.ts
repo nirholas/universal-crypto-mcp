@@ -9,14 +9,12 @@ import { describe, expect, it } from 'vitest';
  * CSPRNG, never Math.random, which is predictable from a handful of outputs.
  */
 export const SECRET_MINTING_FILES = [
-	'packages/automation/social/scripts/test-x402-payment.js',
 	'packages/automation/sweep/src/api/middleware/auth.ts',
 	'packages/defi/chain-tools/BNB-Chain-MCP/src/evm/modules/domains/tools.ts',
 	'packages/defi/protocols/packages/data/crypto-data-aggregator/src/lib/auth.ts',
 	'packages/defi/protocols/packages/generators/github-to-mcp/apps/vscode/src/webviews/ConversionPanel.ts',
 	'packages/defi/protocols/packages/generators/github-to-mcp/apps/vscode/src/webviews/ToolDetailsPanel.ts',
 	'packages/defi/protocols/packages/protocols/sperax-crypto-mcp/BNB-Chain-MCP/src/evm/modules/domains/tools.ts',
-	'packages/defi/protocols/packages/social/xactions/scripts/test-x402-payment.js',
 	'packages/defi/protocols/packages/wallets/sweep/src/api/middleware/auth.ts',
 	'packages/defi/protocols/packages/web/lyra-web3-playground/src/services/community.ts',
 	'packages/defi/protocols/packages/web/qr-payments/src/app/merchant/settings/page.tsx',

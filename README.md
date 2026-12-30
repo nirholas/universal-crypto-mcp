@@ -165,7 +165,6 @@ packages/
 ├── payments/           # Payment infrastructure
 │   └── x402/           # x402 protocol, USDC transfers
 ├── automation/         # Bots & automation
-│   ├── social/         # XActions Twitter automation
 │   ├── sweep/          # Dust sweeping
 │   └── volume/         # Volume tools
 └── generators/         # Meta-tools for building MCP servers
